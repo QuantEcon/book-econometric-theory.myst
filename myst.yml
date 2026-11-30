@@ -1,7 +1,7 @@
 version: 1
 project:
   # (i)/(a) list markers: the fork parses them (qe-v8+), book-theme renders
-  # every ordered list as 1., 2., ...; this plugin + fancy-lists.css draw the
+  # every ordered list as 1., 2., ...; this plugin + book.css draw the
   # print markers. Copied from QuantEcon/book-dp2's mystmd/.
   plugins:
     - fancy-lists.mjs
@@ -279,7 +279,7 @@ site:
   # the mystmd this edition pins.
   template: https://github.com/QuantEcon/myst-theme/releases/download/qe-v1/book-theme.zip
   options:
-    style: fancy-lists.css
+    style: book.css
     # base_url comes from BASE_URL in the deploy workflow
     # The logo at the top left, from John's cover art: cropped to the drawing,
     # with the white around it cleared. The dark copy has a light axis and
