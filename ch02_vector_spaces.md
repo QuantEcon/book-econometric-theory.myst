@@ -953,7 +953,7 @@ One of the core concepts in this book is orthogonality, not just of vectors but 
 ### Definition and Basic Properties
 Let $\boldx$ and $\boldz$ be vectors in $\RR^N$. If $\inner{\boldx,  \boldz} = 0$, then we write **$\boldx \perp \boldz$** and call $\boldx$ and $\boldz$ **orthogonal**. In $\RR^2$, $\boldx$ and $\boldz$ are orthogonal when they are perpendicular to one another, as in [figure %s](#f-xpz). For $\boldx \in \RR^N$ and $S \subset \RR^N$, we say that **$\boldx$ is orthogonal to $S$** if $\boldx \perp \boldz$ for all $\boldz \in S$ ([figure %s](#f-xpS)), and we write **$\boldx \perp S$**. A set of vectors $\{\boldz_1, \ldots, \boldz_K\} \subset \RR^N$ is called an **orthogonal set** if its elements are mutually orthogonal, that is, if $\boldz_j \perp \boldz_k$ whenever $j$ and $k$ are distinct.
 
-````{prf:property}
+````{prf:property} Pythagorian law
 :label: fa-pythag
 
 If $\{\boldz_1,\ldots, \boldz_K\}$ is an orthogonal set, then
@@ -1056,7 +1056,7 @@ $$ (eq-mproj)
 
 The next theorem tells us that a solution $\hboldy$ to this minimization problem always exists, as well as providing a means to identify it.
 
-```{prf:theorem}
+```{prf:theorem} Orthogonal Projection Theorem I
 :label: t-opt
 
 Let $\boldy \in \RR^N$ and let $S$ be any nonempty linear subspace of $\RR^N$. The following statements are true:
@@ -1133,7 +1133,7 @@ Orthogonal projection under $\boldP$
 
 Using this notation, we can restate the orthogonal projection theorem, as well as adding some properties of $\boldP$:
 
-```{prf:theorem}
+```{prf:theorem} Orthogonal Projection Theorem II
 :label: t-opt2
 
 Let $S$ be any linear subspace of $\RR^N$, and let $\boldP = \proj S$. The following statements are true:

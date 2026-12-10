@@ -620,7 +620,7 @@ The Frisch–Waugh–Lovell (FWL) theorem yields an expression for an arbitrary 
 
 - $\boldM_1 := \boldI - \boldP_1 =$ the corresponding residual projection.
 
-```{prf:theorem}
+```{prf:theorem} FWL theorem
 :label: t-fwl
 
 The vector $\hboldbeta_2$ satisfies
@@ -990,10 +990,10 @@ At the end of the proof of [theorem %s](#t-fwl), it was claimed that the matrix 
 ```
 
 
-```{exercise}
+```{exercise} Computational
 :label: ex-ch11_regression-auto-4
 
-Build an arbitrary data set $\boldX$, $\boldy$ by simulation. Run a regression with the intercept, and record the values of the estimated coefficients of the nonconstant (i.e., $k \geq 2$) regressors. Confirm that these values are equal to the estimated coefficients of the no-intercept regression after all variables have been centered around their mean.
+ Build an arbitrary data set $\boldX$, $\boldy$ by simulation. Run a regression with the intercept, and record the values of the estimated coefficients of the nonconstant (i.e., $k \geq 2$) regressors. Confirm that these values are equal to the estimated coefficients of the no-intercept regression after all variables have been centered around their mean.
 ```
 
 

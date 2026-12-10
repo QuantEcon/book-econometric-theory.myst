@@ -13,28 +13,28 @@ In this section we introduce the OLS assumptions and study the finite sample pro
 ### Assumptions
 Let $\boldX$ and $\boldy$ be as defined in {ref}`s-olsfp`. The OLS assumptions are as follows:
 
-```{prf:assumption}
+```{prf:assumption} Full rank
 :label: a-fr2
 
 $\boldX$ has full column rank with probability one.
 ```
 
 
-```{prf:assumption}
+```{prf:assumption} Linearity
 :label: a-lols
 
 The observations satisfy $\boldy = \boldX \boldbeta + \boldu$ for some unknown $K$-vector of parameters $\boldbeta$ and unobservable vector of shocks $\boldu$.
 ```
 
 
-```{prf:assumption}
+```{prf:assumption} Orthogonal regressors
 :label: a-bols
 
 $\EE [ \boldu \given \boldX ] = \boldzero$.
 ```
 
 
-```{prf:assumption}
+```{prf:assumption} Spherical errors
 :label: a-bols2
 
 $\EE [ \boldu \boldu^\T \given \boldX ] = \sigma^2 \boldI$ for some unknown $\sigma > 0$.
@@ -321,7 +321,7 @@ For a proof, see [exercise %s](#ex-olsev) and its solution.
 
 Is the value on the right-hand side of {eq}`eq-vhbb` small or large? A famous result in OLS theory is that under the stated conditions, the OLS estimator $\hboldbeta$ is best linear unbiased. That is, in the class of linear unbiased estimators of $\boldbeta$, the OLS estimator has the lowest variance.
 
-````{prf:theorem}
+````{prf:theorem} Gauss–Markov
 :label: t-gm
 
 Let [assumptions %s](#a-fr2)–[%s](#a-bols2) hold and let $\boldb$ be an estimator of $\boldbeta$. If $\boldb$ is linear and unbiased, then

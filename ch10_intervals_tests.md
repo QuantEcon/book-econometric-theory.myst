@@ -780,7 +780,7 @@ Such a test is said to be **consistent**. Show that the test in [example %s](#eg
 ````
 
 
-```{exercise}
+```{exercise} Computational
 :label: ex-chst
 
 The chi-squared goodness of fit test is used to test whether or not a given data set was generated from a particular discrete distribution, described by a PMF $p_1,\ldots,p_J$ over values $1,\ldots,J$. More precisely, let $x_1,\ldots,x_N$ be $N$ random variables, each $x_n$ taking integer values between $1$ and $J$. The null hypothesis of the test is that the sample is IID with $\PP\{x_n = j\} = p_j$ for $n \in \{1,\ldots,N\}$ and $j \in \{1,\ldots,J\}$. The test statistic is given by
@@ -792,10 +792,10 @@ where $q_j$ is the fraction of the sample $x_1,\ldots,x_N$ taking the value $j$.
 ```
 
 
-```{exercise}
+```{exercise} Computational
 :label: ex-ch10_intervals_tests-auto-1
 
-This exercise continues on from [ex. %s](#ex-chst). Under the null hypothesis, $X$ in {eq}`eq-ts` is asymptotically chi-squared with $J - 1$ degrees of freedom. Let $J = 3$ with $p_1 = 0.2$, $p_2 = 0.2$ and $p_3 = 0.6$. Let $N = 20$. By repeatedly simulating 20 IID observations $x_1,\ldots,x_{20}$ from this PMF,[^6] generate 5,000 independent observations of the statistic $X$, and store them in a vector called `obsX`. Plot the ECDF of `obsX`. In the same figure, plot the chi-squared CDF with 2 degrees of freedom. The functions should be close. (You can improve the fit further by taking $N$ larger.)
+ This exercise continues on from [ex. %s](#ex-chst). Under the null hypothesis, $X$ in {eq}`eq-ts` is asymptotically chi-squared with $J - 1$ degrees of freedom. Let $J = 3$ with $p_1 = 0.2$, $p_2 = 0.2$ and $p_3 = 0.6$. Let $N = 20$. By repeatedly simulating 20 IID observations $x_1,\ldots,x_{20}$ from this PMF,[^6] generate 5,000 independent observations of the statistic $X$, and store them in a vector called `obsX`. Plot the ECDF of `obsX`. In the same figure, plot the chi-squared CDF with 2 degrees of freedom. The functions should be close. (You can improve the fit further by taking $N$ larger.)
 ```
 
 

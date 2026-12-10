@@ -90,7 +90,7 @@ As discussed in [example %s](#eg-ztar), the model has a unique, globally stable 
 ````
 
 
-```{prf:assumption}
+```{prf:assumption} Weak exogeneity
 :label: a-stsc
 
 The shocks $\{u_t\}$ are IID. Moreover

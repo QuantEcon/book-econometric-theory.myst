@@ -1109,7 +1109,7 @@ $$ (eq-mproj2)
 
 The next theorem mimics [theorem %s](#t-opt). A nice treatment that covers the current setting can be found in chapter 2 of {cite}`cheney2013analysis`.
 
-```{prf:theorem}
+```{prf:theorem} Orthogonal Projection Theorem IV
 :label: t-opt4
 
 Let $y \in L_2$ and let $S$ be any nonempty closed linear subspace of $L_2$. The following statements are true:
