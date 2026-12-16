@@ -1801,7 +1801,7 @@ q(s) = G'(s)
         = p(\psi^{-1}(s)) \, \frac{\diff \psi^{-1}(s)}{\diff s}
 ```
 
-Since $\psi^{-1}$ is increasing, this agrees with {eq}`eq-trden`.
+Since $\psi^{-1}$ is increasing, this agrees with {eq}`eq-trden`. ◻
 ````
 
 
@@ -1853,7 +1853,7 @@ p_1(s_1) =
     \end{cases}
 ```
 
-It follows that {eq}`eq-m` is valid.
+It follows that {eq}`eq-m` is valid. ◻
 ````
 
 
@@ -1869,6 +1869,8 @@ F(s) = \PP\{x^2 \leq s\} = \PP\{-\sqrt{s} \leq x \leq \sqrt{s}\}
 ```
 
 Differentiating with respect to $s$ gives $f(s) = \phi(\sqrt{s}) s^{-1/2}$. Plugging in the definition of the $\nN(0,1)$ density and using $\Gamma(1/2) = \sqrt{\pi}$ gives the density in [example %s](#eg-chisq) when $k=1$.
+
+◻
 ````
 
 
@@ -1913,7 +1915,7 @@ By differentiating, we get the density $p(s) = 2s$, and by integrating $\int_0^1
 \end{aligned}
 ```
 
-Hence $\PP\{w \leq s\} = 2s - s^2$.
+Hence $\PP\{w \leq s\} = 2s - s^2$. ◻
 ````
 
 
@@ -1929,6 +1931,8 @@ Since $\boldz^\T \boldA \boldz$ has the form $\sum_{i=1}^N \sum_{j=1}^N  a_{ij} 
         = \trace \boldA
         
 ```
+
+◻
 ````
 
 
@@ -1943,6 +1947,8 @@ The respective solutions are as follows:
 (iii) $\lL(\| \boldx \|^2) = \chi^2(N)$ by [fact %s](#fa-ssnac).
 
 (iv) $\lL(\bolda^\T \boldx) = \nN(0, \|\bolda\|^2)$ by [fact %s](#fa-nipre).
+
+◻
 ```
 
 
@@ -1958,7 +1964,7 @@ Let $p \star q$ be as defined in {eq}`eq-discreteconv`, let $z := x + y$ where $
          = \sum_{k \geq 0} \PP\{ x + k = j \} q(k)
 ```
 
-Using $\PP\{ x + k = j \} =\PP\{ x = j -k \} = p(j - k)$ completes the proof.
+Using $\PP\{ x + k = j \} =\PP\{ x = j -k \} = p(j - k)$ completes the proof. ◻
 ````
 
 
@@ -1976,7 +1982,7 @@ Let $S$, $\boldP$, $\boldM$, and $\boldz$ be as in the statement of the question
         = \boldzero
 ```
 
-The final equality follows from [fact %s](#fa-opt3).
+The final equality follows from [fact %s](#fa-opt3). ◻
 ````
 
 
@@ -1993,18 +1999,24 @@ Let $z$ and $S$ be as described in the question. $S$ is a linear subspace of $L_
         = 0
         
 ```
+
+◻
 ````
 
 
 ```{solution} ex-pcs
 
 We saw in [example %s](#eg-projam) that $\boldP x = \mu \1$, so $\boldM x = x - \mu \1$, or, written more conventionally, $\boldM x = x - \mu$. The norm of $\boldM x$ is $\| \boldM x \| = \sqrt{\EE[ (x - \mu)^2 ]} = \sigma$, as was to be shown.
+
+◻
 ```
 
 
 ```{solution} ex-precsrv
 
 Let $x, y, S$, and $\boldP$ be as in the statement of the exercise, and let $\boldP y$ be as defined in {eq}`eq-pryonxa`. As a scalar multiple of $x$ it's clear that $\boldP y \in S$, so we need only show that $y - \boldP y \perp x$, or, equivalently, $\EE[xy - x\boldP y] = 0$. Substituting in the expression for $\boldP y$ in {eq}`eq-pryonxa` and using linearity of $\EE$ confirms this equality.
+
+◻
 ```
 
 
@@ -2019,19 +2031,21 @@ Assume the conditions of [fact %s](#fa-mpr) and adopt the notation stated there.
         = \EE[\bolda^\T \boldx \boldx^\T \boldb^* ]
 ```
 
-Substituting in the definition of $\boldb^*$ and some easy manipulations confirm that this equality holds.
+Substituting in the definition of $\boldb^*$ and some easy manipulations confirm that this equality holds. ◻
 ````
 
 
 ```{solution} ex-rtblp0
 
 Let $z = \ell(\boldx)$ where $\ell$ is a linear function. The claim is that $z$ is square integrable. By [theorem %s](#t-lmaeq), we can write $z$ as $z = \boldx^\T \bolda$ for some $\bolda \in \RR^K$. Applying the Cauchy–Schwarz inequality for vectors, we have $z^2 \leq \| \boldx\|^2 \, \| \bolda \|^2$. Since $\| \boldx \|$ is in $L_2$, it follows that $\EE[z^2] < \infty$.
+
+◻
 ```
 
 
 ```{solution} ex-rtblp
 
-Adopt the setting and notation of [exercise %s](#ex-rtblp). Let $\gG$ be the set of all $\boldx$-measurable functions in $L_2$. Let $S = \Span\{\boldx\} =$ the linear $\boldx$-measurable functions in $L_2$. (As in {ref}`sss-pr`, we are assuming that $\| \boldx \|$ is in $L_2$, which assures us that elements of $S$ are in fact in $L_2$. See [ex. %s](#ex-rtblp0).) Clearly $S \subset \gG$. The result now follows from [fact %s](#fa-subsubl2).
+Adopt the setting and notation of [exercise %s](#ex-rtblp). Let $\gG$ be the set of all $\boldx$-measurable functions in $L_2$. Let $S = \Span\{\boldx\} =$ the linear $\boldx$-measurable functions in $L_2$. (As in {ref}`sss-pr`, we are assuming that $\| \boldx \|$ is in $L_2$, which assures us that elements of $S$ are in fact in $L_2$. See [ex. %s](#ex-rtblp0).) Clearly $S \subset \gG$. The result now follows from [fact %s](#fa-subsubl2). ◻
 ```
 
 
@@ -2043,7 +2057,7 @@ Let $y$ be independent of $\boldx$. From the definition of conditional expectati
 
 (ii) $\EE[ \EE[y] g(\boldx)] = \EE[ y g(\boldx)]$ for any $\bB$-measurable $g$.
 
-Part (i) is trivial because $\EE[y]$ is constant (see [example %s](#eg-cmag)). Regarding (ii), if $g$ is any such function, then by [facts %s](#fa-imme) and [%s](#fa-rviifi) we have $\EE[ y g(\boldx)] = \EE[y] \EE[g(\boldx)]$. The result follows.
+Part (i) is trivial because $\EE[y]$ is constant (see [example %s](#eg-cmag)). Regarding (ii), if $g$ is any such function, then by [facts %s](#fa-imme) and [%s](#fa-rviifi) we have $\EE[ y g(\boldx)] = \EE[y] \EE[g(\boldx)]$. The result follows. ◻
 ```
 
 
@@ -2063,13 +2077,13 @@ Regarding (i), $\EE[y \given \gG]$ is $\gG$-measurable by definition, and $x$ is
 \EE[ \EE[y \given \gG] u ] = \EE[ y u ]
 ```
 
-Since $u \in L_2(\gG)$, this is immediate from the definition of $\EE[y \given \gG]$.
+Since $u \in L_2(\gG)$, this is immediate from the definition of $\EE[y \given \gG]$. ◻
 ````
 
 
 ```{solution} ex-ceoac
 
-By [fact %s](#fa-coce), we know that if $\alpha$ is $\gG$-measurable, then $\EE[ \alpha \given \gG] = \alpha$. {prf:ref}`eg-cmag` tells us that $\alpha$ is indeed $\gG$-measurable.
+By [fact %s](#fa-coce), we know that if $\alpha$ is $\gG$-measurable, then $\EE[ \alpha \given \gG] = \alpha$. {prf:ref}`eg-cmag` tells us that $\alpha$ is indeed $\gG$-measurable. ◻
 ```
 
 
@@ -2095,13 +2109,13 @@ The first claim is obvious. Regarding {eq}`eq-cexpdcp`, let $h$ be any such func
 \end{aligned}
 ```
 
-This is equal to the right-hand side of {eq}`eq-cexpdcp`, and the proof is done.
+This is equal to the right-hand side of {eq}`eq-cexpdcp`, and the proof is done. ◻
 ````
 
 
 [^1]: For technical details on these constructions see, for example, chapter 4 of {cite}`cinlar`.
 
-[^2]: See page  for more discussion of rectangles.
+[^2]: See [here](#eq-rectang) for more discussion of rectangles.
 
 [^3]: Uniqueness is a probability one statement: Any two solutions $\hat y_1$ and $\hat y_2$ satisfy $\PP\{\hat y_1 = \hat y_2\}=1$. We've already agreed not to distinguish between such elements. See the discussion after [fact %s](#fa-l2se).
 

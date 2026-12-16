@@ -1365,7 +1365,7 @@ Letting $\mu := \EE[y_n]$ we can write $y_n = \mu + u_n$ when $u_n := y_n - \mu$
         = \frac{1}{N} \sum_{n=1}^N y_n = \bar y_N
 ```
 
-Reading right to left, the sample mean of $\boldy$ is the OLS estimate of the mean.
+Reading right to left, the sample mean of $\boldy$ is the OLS estimate of the mean. ◻
 ````
 
 
@@ -1392,6 +1392,8 @@ Regarding (iii), since $\boldM$ is symmetric and idempotent , we have
         = \boldu^\T \boldM\boldu 
         
 ```
+
+◻
 ````
 
 
@@ -1406,6 +1408,8 @@ The respective proofs for claims 1–4 are as follows:
 (iii) $\EE [ u_m x_{nk} ] = \EE [ \EE [ u_m x_{nk} \given x_{nk} ] ] = \EE [ x_{nk} \EE [ u_m  \given x_{nk} ] ] = 0$
 
 (iv) $\cov [ u_m, x_{nk} ] = \EE [ u_m x_{nk} ] - \EE[u_m] \EE[x_{nk}] = 0$
+
+◻
 ```
 
 
@@ -1422,6 +1426,8 @@ By definition, $\var \boldu = \EE[ \boldu \boldu^\T ]  - \EE[ \boldu ] \EE[ \bol
         = \sigma^2 \boldI 
         
 ```
+
+◻
 ````
 
 
@@ -1457,6 +1463,8 @@ Moreover, $\boldA ( \sigma^2 \boldI ) \boldA^\T = \sigma^2 \boldA \boldA^\T = \s
         = \sigma^2 (\boldX^\T \boldX)^{-1} 
         
 ```
+
+◻
 ````
 
 
@@ -1470,7 +1478,7 @@ Note first that $\boldP \boldu$ and $\boldM \boldu$ are independent by [fact %s]
 \hboldbeta = \boldbeta + (\boldX^\T \boldX)^{-1} \boldX^\T \boldP \boldu
 ```
 
-as can be seen by writing out $\boldP$ in terms of $\boldX$ and canceling to get {eq}`eq-hg`.
+as can be seen by writing out $\boldP$ in terms of $\boldX$ and canceling to get {eq}`eq-hg`. ◻
 ````
 
 
@@ -1536,6 +1544,8 @@ Regarding the second term on the right-hand side, we have
         = \boldzero
         
 ```
+
+◻
 ````
 
 
@@ -1559,7 +1569,7 @@ Since $\boldM$ is a function of $\boldX$, we have $\EE [ \boldM \boldu \given \b
 \end{aligned}
 ```
 
-The claim now follows from $\boldX^\T \boldM = (\boldM \boldX)^\T = \boldzero$.
+The claim now follows from $\boldX^\T \boldM = (\boldM \boldX)^\T = \boldzero$. ◻
 ````
 
 
@@ -1589,12 +1599,14 @@ Regarding the claim that $\var[\boldP \boldy \given \boldX ] = \sigma^2 \boldP$,
 ```
 
 Using symmetry and idempotence of $\boldP$, we obtain $\var[\boldP \boldy \given \boldX ] = \sigma^2 \boldP$.
+
+◻
 ````
 
 
 ```{solution} ex-statt
 
-Similar to the solution of [exercise %s](#ex-stato).
+Similar to the solution of [exercise %s](#ex-stato). ◻
 ```
 
 
@@ -1645,7 +1657,7 @@ To complete the proof, we just observe that
 \end{aligned}
 ```
 
-where the last equality is due to symmetry and idempotence of $\boldM_1$. We conclude that {eq}`eq-voir` is valid.
+where the last equality is due to symmetry and idempotence of $\boldM_1$. We conclude that {eq}`eq-voir` is valid. ◻
 ````
 
 
@@ -1679,6 +1691,8 @@ Finally, since the only random variables in $\boldX$ are the random variables in
         = \sigma^2 / \sum_{n=1}^N (x_n - \bar x)^2
         
 ```
+
+◻
 ````
 
 
@@ -1727,7 +1741,7 @@ Hence, to establish {eq}`eq-fstatrp`, we need to show that
             {\| \boldM_c \boldy \|^2 - \| \boldP \boldM_c \boldy \|^2}
 ```
 
-This is can be established using {eq}`eq-rsamy`.
+This is can be established using {eq}`eq-rsamy`. ◻
 ````
 
 
@@ -1735,13 +1749,13 @@ This is can be established using {eq}`eq-rsamy`.
 
 We have shown previously that $\boldM \boldy = \boldM \boldu$ and $\boldP \boldy = \boldX \boldbeta + \boldP \boldu$. Since we are conditioning on $\boldX$, we can treat it as constant. When $\boldX$ is constant, $\boldP$, $\boldM$ and $\boldX \boldbeta$ are all constant. Since linear (or affine) transformations of normal random vectors are normal, $\boldM \boldu$ and $\boldX \boldbeta + \boldP \boldu$ are both normally distributed.
 
-It remains to show that $\boldP \boldy$ and $\boldM \boldy$ are independent given $\boldX$. Since they are normally distributed given $\boldX$, we need only show that they are uncorrelated given $\boldX$. This was already proved in [exercise %s](#ex-covpmz).
+It remains to show that $\boldP \boldy$ and $\boldM \boldy$ are independent given $\boldX$. Since they are normally distributed given $\boldX$, we need only show that they are uncorrelated given $\boldX$. This was already proved in [exercise %s](#ex-covpmz). ◻
 ```
 
 
 ````{solution} ex-gls
 
-The proof of $\EE [ \boldu_c \given \boldX_c ] = \boldzero$ is easy. Regarding the second claim, recall that $\boldC$ is a nonsingular matrix chosen to satisfy $\boldC^\T \boldC = \boldOmega^{-1}$. (Existence is from the Cholesky decomposition; see page .) From $\boldu_c = \boldC \boldu$ we have
+The proof of $\EE [ \boldu_c \given \boldX_c ] = \boldzero$ is easy. Regarding the second claim, recall that $\boldC$ is a nonsingular matrix chosen to satisfy $\boldC^\T \boldC = \boldOmega^{-1}$. (Existence is from the Cholesky decomposition; see {prf:ref}`fa-cholesky`.) From $\boldu_c = \boldC \boldu$ we have
 
 ```{math}
 :enumerated: false
@@ -1762,12 +1776,14 @@ Since $\boldC$ is nonsingular, we have
         = \boldI
         
 ```
+
+◻
 ````
 
 
 ```{solution} ex-mbid
 
-If not then $\boldZ^\T \boldX$ has fewer rows than columns, and hence its columns cannot be linearly independent. See [theorem %s](#t-exth).
+If not then $\boldZ^\T \boldX$ has fewer rows than columns, and hence its columns cannot be linearly independent. See [theorem %s](#t-exth). ◻
 ```
 
 
@@ -1797,7 +1813,7 @@ Therefore
         \EE[ (\boldX^\T \boldX)^{-1} \boldX^\T \boldZ ] \boldtheta
 ```
 
-If $\boldX^\T \boldZ = \boldzero$ then the last term on the right-hand side drops out, and $\hboldbeta$ is unbiased. Otherwise $\hboldbeta$ is biased.
+If $\boldX^\T \boldZ = \boldzero$ then the last term on the right-hand side drops out, and $\hboldbeta$ is unbiased. Otherwise $\hboldbeta$ is biased. ◻
 ````
 
 
@@ -1814,7 +1830,7 @@ To solve this exercise it suffices to give an example of a model that satisfies 
         = \beta + \frac{u}{x}
 ```
 
-Using $x=u$ gives $\EE [ \hat \beta_{{\rm IVLS}} ]  =\hat \beta_{{\rm IVLS}} = \beta + 1$.
+Using $x=u$ gives $\EE [ \hat \beta_{{\rm IVLS}} ]  =\hat \beta_{{\rm IVLS}} = \beta + 1$. ◻
 ````
 
 
@@ -1831,7 +1847,7 @@ By [theorem %s](#t-projon), the matrix that implements orthogonal projection ont
         = [ \boldX^\T \boldP_Z\boldX ]^{-1} \boldX^\T \boldP_Z  \boldy
 ```
 
-(The second equality uses symmetry and idempotence of $\boldP_Z$. See [fact %s](#fa-pmsi).) Using the definition of $\boldP_Z$ gives {eq}`eq-ivls`.
+(The second equality uses symmetry and idempotence of $\boldP_Z$. See [fact %s](#fa-pmsi).) Using the definition of $\boldP_Z$ gives {eq}`eq-ivls`. ◻
 ````
 
 

@@ -2003,6 +2003,8 @@ Prove the Chebyshev inequalities {eq}`eq-chein0` and {eq}`eq-chein`.
 ```{solution} ex-dma
 
 Let $\fF$ be a $\sigma$-algebra and let $A, B \in \fF$. The claim is that $A \cap B \in \fF$. To see this, note that by the definition of a $\sigma$-algebra we must have $A^c \in \fF$ and $B^c \in \fF$. Since $\fF$ is closed under the taking of unions, this means that $A^c \cup B^c \in \fF$. Applying [fact %s](#fa-bpos) gives $(A \cap B)^c \in \fF$. But then $A \cap B \in \fF$, as was to be shown.
+
+◻
 ```
 
 
@@ -2032,13 +2034,15 @@ Since $B \subset (A \cup B)$, we can apply part 1 of [fact %s](#fa-bpro) to obt
 \PP(A) = \PP(A \cup B) - \PP(B) + \PP(A \cap B)
 ```
 
-Rearranging this expression gives the result that we are seeking.
+Rearranging this expression gives the result that we are seeking. ◻
 ````
 
 
 ```{solution} ex-abc
 
 First $\PP(C) = 1/3$ as $1=\PP(\Omega)=\PP(A \cup B \cup C)=\PP(A)+\PP(B)+\PP(C)=1/3+1/3+\PP(C)$, and hence $\PP(C)=1/3$. In addition $\PP(A \cup B)=2/3$, $\PP(A\cap B)=0$, $\PP(A^c)=2/3$, $\PP(A^c \cup B^c)=\PP( (A \cap B)^c) = \PP(\Omega) =1$, and $\PP(A \cap C)=0 \neq 1/9 = \PP(A) \PP(C)$. Therefore $A$ is not independent of $C$.
+
+◻
 ```
 
 
@@ -2055,13 +2059,15 @@ When the die is rolled one face must come up, so the sum of the probabilities is
         = \sum_{m=1}^6 qm = 1
 ```
 
-Solving the last equality for $q$, we get $q = 1/21$.
+Solving the last equality for $q$, we get $q = 1/21$. ◻
 ````
 
 
 ```{solution} ex-cbif
 
 Let $A_1, \ldots, A_N$ be subsets of $\Omega$. Pick any $\omega \in \Omega$. Regarding part (i), suppose first that $\1_{\cap_{n=1}^N A_n}(\omega) = 1$. Then $\omega \in \cap_{n=1}^N A_n$, and hence $\omega \in A_n$ for all $n$. But then $\prod_{n=1}^N \1_{A_n}(\omega) = 1$. Conversely, if $\1_{\cap_{n=1}^N A_n}(\omega) = 0$, then $\omega$ is not in at least one $A_n$, so $\prod_{n=1}^N \1_{A_n}(\omega) = 0$. This verifies part (i) of [fact %s](#fa-cbif). The proof of (ii) is similar.
+
+◻
 ```
 
 
@@ -2105,7 +2111,7 @@ Finally, if $\omega_0$ is in neither $A$ nor $B$, then
         = \1\{\omega_0 \in A \} + \1\{\omega_0 \in B \}
 ```
 
-We have shown that (i)–(iii) hold, and hence $\PP$ is a probability on $\Omega$.
+We have shown that (i)–(iii) hold, and hence $\PP$ is a probability on $\Omega$. ◻
 ````
 
 
@@ -2151,31 +2157,31 @@ Applying [fact %s](#fa-bpro2) and independence, we can transform the right-hand 
             = \PP(A^c) \PP(B^c)
 ```
 
-In other words, $A^c$ and $B^c$ are independent.
+In other words, $A^c$ and $B^c$ are independent. ◻
 ````
 
 
 ```{solution} ex-mchip
 
-The proof is almost identical to the proof of additivity in [example %s](#eg-ram).
+The proof is almost identical to the proof of additivity in [example %s](#eg-ram). ◻
 ```
 
 
 ```{solution} ex-mchip2
 
-The proof of independence is essentially the same as the proof of independence of $A$ and $B$ in [example %s](#eg-roditwi).
+The proof of independence is essentially the same as the proof of independence of $A$ and $B$ in [example %s](#eg-roditwi). ◻
 ```
 
 
 ```{solution} ex-fdoex0
 
-Let $x$ be finite-valued, with range $\{s_1, \ldots, s_J\}$. Let $A_j := \{x = s_j\}$. By the definition of a function (see {ref}`ss-functions`), each $\omega \in \Omega$ lies in exactly one $A_j$. Hence $A_1, \ldots, A_J$ is a partition of $\Omega$, and $x = \sum_{j=1}^J s_j \1_{A_j}$.
+Let $x$ be finite-valued, with range $\{s_1, \ldots, s_J\}$. Let $A_j := \{x = s_j\}$. By the definition of a function (see {ref}`ss-functions`), each $\omega \in \Omega$ lies in exactly one $A_j$. Hence $A_1, \ldots, A_J$ is a partition of $\Omega$, and $x = \sum_{j=1}^J s_j \1_{A_j}$. ◻
 ```
 
 
 ```{solution} ex-fdoex
 
-Clearly $x$ is finite-valued, so, by {eq}`eq-expec`, the expectation is given by $\EE x = \sum_{j=1}^J s_j \, \PP\{x = s_j\}$. Hence, to confirm $\EE x := \sum_{j=1}^J s_j \PP(A_j)$, we need only show that $\{x = s_j\} = A_j$. That the last statement is true follows from {eq}`eq-simple` and the fact that $A_1, \ldots, A_J$ is a partition of $\Omega$.
+Clearly $x$ is finite-valued, so, by {eq}`eq-expec`, the expectation is given by $\EE x = \sum_{j=1}^J s_j \, \PP\{x = s_j\}$. Hence, to confirm $\EE x := \sum_{j=1}^J s_j \PP(A_j)$, we need only show that $\{x = s_j\} = A_j$. That the last statement is true follows from {eq}`eq-simple` and the fact that $A_1, \ldots, A_J$ is a partition of $\Omega$. ◻
 ```
 
 
@@ -2192,6 +2198,8 @@ Let $x$ be finite with range $\{s_1, \ldots, s_J\}$ and let $\alpha$ be any cons
         = \alpha \EE [x]
         
 ```
+
+◻
 ````
 
 
@@ -2231,13 +2239,15 @@ Performing a similar calculation with $y$ produces
 \EE[y] := \PP(B) = \PP(B \setminus A) + \PP(A \cap B)
 ```
 
-Summing these equations produces the value on the right-hand side of {eq}`eq-adexf`, thereby confirming $\EE[x + y] = \EE[x] + \EE[y]$.
+Summing these equations produces the value on the right-hand side of {eq}`eq-adexf`, thereby confirming $\EE[x + y] = \EE[x] + \EE[y]$. ◻
 ````
 
 
 ```{solution} ex-psto
 
 Let $P(\{s_j\}_{j \geq 1}) = 1$ and $p_j := P\{s_j\}$ as stated in the exercise. The set $\{s_j\}_{j \geq 1}$ can be written as $\cup_{j=1}^{\infty} \{s_j\}$. Since $P$ is a distribution it is countably additive and hence $1= P(\cup_{j=1}^{\infty} \{s_j\}) = \sum_{j=1}^\infty P\{s_j\} = \sum_{j=1}^\infty p_j$.
+
+◻
 ```
 
 
@@ -2257,6 +2267,8 @@ F(s)
         = \sum_{j=1}^J \1\{s_j \leq s\} p_j
         
 ```
+
+◻
 ````
 
 
@@ -2283,7 +2295,7 @@ We are assuming that $x$ has finite range, and hence takes only finitely many di
         \leq \lim_{s \to \infty} \PP(\Omega) = 1
 ```
 
-From these two inequalities we get $1 \leq \lim_{s \to \infty} F_x(s) \leq 1$, which is equivalent to $\lim_{s \to \infty} F_x(s) = 1$.
+From these two inequalities we get $1 \leq \lim_{s \to \infty} F_x(s) \leq 1$, which is equivalent to $\lim_{s \to \infty} F_x(s) = 1$. ◻
 ````
 
 
@@ -2308,7 +2320,7 @@ By assumption, $\PP\{x = -s\} = 0$. Applying [fact %s](#fa-axb) then yields
 F_{|x|} (s) = \PP\{-s < x \leq s\} = F(s) - F(-s)
 ```
 
-As discussed after [fact %s](#fa-avsc), symmetry is equivalent to $F(-s) = 1 - F(s)$. Plugging this in to the right-hand side of the previous expression gives $F_{|x|} (s) = 2 F(s) - 1$.
+As discussed after [fact %s](#fa-avsc), symmetry is equivalent to $F(-s) = 1 - F(s)$. Plugging this in to the right-hand side of the previous expression gives $F_{|x|} (s) = 2 F(s) - 1$. ◻
 ````
 
 
@@ -2322,7 +2334,7 @@ $$
         = \PP \cup_{j=1}^J \{x = s_j\}
         = \PP (\Omega) = 1
 $$ (eq-ispmf2)
-(We are using the fact that the sets $\{x = s_j\}$ are disjoint. Why is this always true? Look at the definition of a function given in {ref}`ss-functions`.)
+(We are using the fact that the sets $\{x = s_j\}$ are disjoint. Why is this always true? Look at the definition of a function given in {ref}`ss-functions`.) ◻
 ```
 
 
@@ -2339,7 +2351,7 @@ Evidently $G(s) = 0$ when $s < 0$. For $s \geq 0$ we have
         = F(\sqrt{s})
 ```
 
-Thus, $G(s) = F(\sqrt{s}) \1\{s \geq 0\}$.
+Thus, $G(s) = F(\sqrt{s}) \1\{s \geq 0\}$. ◻
 ````
 
 
@@ -2358,12 +2370,16 @@ If $x(\omega) := \1\{\omega \in A\} \leq \1\{\omega \in B\} =: y(\omega)$ for an
         = \EE y
         
 ```
+
+◻
 ````
 
 
 ```{solution} ex-ofinm
 
 Let $a$ be any nonnegative number, and let $j \leq k$. If $a \geq 1$, then $a^j \leq a^k$. If $a < 1$, then $a^j \leq 1$. Thus, for any $a \geq 0$, we have $a^j \leq a^k + 1$, and for any random variable $x$ we have $|x|^j \leq |x|^k + 1$. Using linearity and monotonicity of expectations and $\EE 1 = 1$, we then have $\EE |x|^j \leq \EE |x^k| + 1$. Hence the $j$th moment exists whenever the $k$th moment exists.
+
+◻
 ```
 
 
@@ -2398,7 +2414,7 @@ We have
 \end{aligned}
 ```
 
-as required.
+as required. ◻
 ````
 
 
@@ -2424,7 +2440,7 @@ x^2
                     \geq \1\{|x| \geq \delta\} \delta^2
 ```
 
-Proceeding as before leads to {eq}`eq-chein`.
+Proceeding as before leads to {eq}`eq-chein`. ◻
 ````
 
 

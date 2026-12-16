@@ -348,7 +348,7 @@ In essence, sets formed by sequences are countable.
 
 (ss-measure)=
 ### Lebesgue Measure and Sets of Measure Zero
-A set $B \subset \RR$ is said to have **Lebesgue measure zero** in $\RR$ if, given any $\epsilon > 0$, there exists a sequence of intervals $I_n = (a_n, b_n)$ such that $B$ is contained in the union of these intervals and $\sum_{n=1}^{\infty} (b_n - a_n) \leq \epsilon$. The definition extends to $\RR^N$ by replacing intervals with rectangles (see page  for a definition of the latter).
+A set $B \subset \RR$ is said to have **Lebesgue measure zero** in $\RR$ if, given any $\epsilon > 0$, there exists a sequence of intervals $I_n = (a_n, b_n)$ such that $B$ is contained in the union of these intervals and $\sum_{n=1}^{\infty} (b_n - a_n) \leq \epsilon$. The definition extends to $\RR^N$ by replacing intervals with rectangles (see [here](#eq-rectang) for a definition of the latter).
 
 For example, any countable set has measure zero. To see this in $\RR$, let $C := \cup_{n=1}^{\infty} \{x_n\}$ with $x_n \in \RR$. Fix $\epsilon >0$. To each $x_n$ we assign an interval $(a_n, b_n)$ containing $x_n$ and satisfying $b_n -a_n < \epsilon 2^{-n}$. The union of intervals contains $C$, and, in addition, the sum of their lengths is $\epsilon \sum_{n=1}^\infty 2^{-n} = \epsilon$.
 

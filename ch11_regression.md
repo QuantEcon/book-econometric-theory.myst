@@ -178,7 +178,7 @@ In terms of geometric interpretation, since $\boldX \hboldbeta$ solves {eq}`eq-o
 
 #### Assumptions
 
-{prf:ref}`t-lssol` and our definition of $\hboldbeta$ in {eq}`eq-thelsqe` require that $\boldX$ has full column rank (or, equivalently, that the columns of $\boldX$ are linearly independent—see page ).
+{prf:ref}`t-lssol` and our definition of $\hboldbeta$ in {eq}`eq-thelsqe` require that $\boldX$ has full column rank (or, equivalently, that the columns of $\boldX$ are linearly independent—see {prf:ref}`fa-frie`).
 
 ```{prf:assumption}
 :label: a-fr
@@ -1024,7 +1024,7 @@ Here we used the fact that the transpose of a scalar is equal to the scalar. How
         \end{pmatrix}
 ```
 
-The second column is a multiple of the first, so the matrix is singular and the determinant is zero. As such it cannot be positive definite (see [fact %s](#fa-ipde)).
+The second column is a multiple of the first, so the matrix is singular and the determinant is zero. As such it cannot be positive definite (see [fact %s](#fa-ipde)). ◻
 ````
 
 
@@ -1041,7 +1041,7 @@ If $\boldy$ is scaled by $\alpha \in \RR$, then
          = \frac{\| \boldP \boldy \|^2}{\| \boldy \|^2}
 ```
 
-Hence the uncentered $R^2$ is unchanged.
+Hence the uncentered $R^2$ is unchanged. ◻
 ````
 
 
@@ -1065,6 +1065,8 @@ Fix $\alpha \in \RR$. By definition, $R^2_\alpha$ is
 ```
 
 where the second inequality follows from the fact that $\boldone \in \colspace \boldX$. Taking the limit as $\alpha \to \infty$, we find that $R^2_\alpha \to 1$ as $\alpha \to \infty$.
+
+◻
 ````
 
 
@@ -1081,6 +1083,8 @@ This follows immediately from the definition of $R^2$, and the fact that, for an
         = (\alpha \boldX) ( (\alpha \boldX)^\T(\alpha \boldX))^{-1} (\alpha \boldX^\T)
         
 ```
+
+◻
 ````
 
 
@@ -1144,7 +1148,7 @@ be the least squares estimators of $\beta_1$ and $\beta_2$ respectively (see {re
             { \| \boldM_c \boldx \|^2 } \| \boldM_c \boldx  \|
 ```
 
-Canceling $\|\boldM_c \boldx  \|$ we get {eq}`eq-seos`. This completes the proof.
+Canceling $\|\boldM_c \boldx  \|$ we get {eq}`eq-seos`. This completes the proof. ◻
 ````
 
 
@@ -1161,6 +1165,8 @@ It is sufficient to show that $\boldP \boldM_c = \boldM_c \boldP$. Since $\boldo
         = \boldM_c \boldP 
         
 ```
+
+◻
 ````
 
 
@@ -1178,6 +1184,8 @@ It suffices to show that $\| \boldP \boldM_c \boldy \|^2 = \sum_{n=1}^N (\hat y_
         = \| \boldP \boldM_c \boldy \|^2
         
 ```
+
+◻
 ````
 
 
@@ -1195,7 +1203,7 @@ Adopt the notation and assumptions of [fact %s](#fa-rsqe). Let $\boldy$ be given
         \leq 1
 ```
 
-where the final inequality follows from [theorem %s](#t-opt2). Hence $R^2_b \geq R^2_a$, and regressing with $\boldX_b$ produces (weakly) larger $R^2$.
+where the final inequality follows from [theorem %s](#t-opt2). Hence $R^2_b \geq R^2_a$, and regressing with $\boldX_b$ produces (weakly) larger $R^2$. ◻
 ````
 
 
@@ -1232,6 +1240,8 @@ will be confirmed if $\boldy - \boldX \hboldbeta \; \perp\; \boldX(\hboldbeta - 
         = 0
         
 ```
+
+◻
 ````
 
 
@@ -1255,7 +1265,7 @@ If $a$ and $b$ are nonnegative constants with $a \leq b$, then $\sqrt{a} \leq \s
         \quad \text{for any } \boldb \in \RR^K
 ```
 
-In other words, $\hboldbeta$ is a solution to $\min_{\boldb \in \RR^K} \| \boldy - \boldX \boldb \|$. The "vice versa" argument follows along similar lines.
+In other words, $\hboldbeta$ is a solution to $\min_{\boldb \in \RR^K} \| \boldy - \boldX \boldb \|$. The "vice versa" argument follows along similar lines. ◻
 ````
 
 
@@ -1283,6 +1293,8 @@ where the last equality uses the fact the $\boldP$ is symmetric. Moreover, by [e
         = 0
         
 ```
+
+◻
 ````
 
 
@@ -1300,12 +1312,16 @@ Since $\boldone \in \colspace \boldX$, we have $\boldP\boldone = \boldone$. It f
         = \frac{1}{N} \sum_{n=1}^N y_n
         
 ```
+
+◻
 ````
 
 
 ```{solution} ex-yibx
 
 If $R^2 = 1$, then, by {eq}`eq-bdtss`, we have $\| \boldM \boldy \|^2 = 0$, and hence have $\hat \boldu = \boldM \boldy  = \boldzero$. Since $\boldM \boldy + \boldP \boldy = \boldy$, this implies that $\boldP \boldy = \boldy$. But then $\boldy \in \colspace \boldX$ by (vi) of [theorem %s](#t-opt2).
+
+◻
 ```
 
 
@@ -1328,13 +1344,13 @@ From [fact %s](#fa-subsub2) we have $\boldM \boldM_c \boldy = \boldM \boldy$. Us
         = \| \boldP \boldM_c \boldy \|^2 + \| \boldM \boldy \|^2
 ```
 
-Rearranging gives {eq}`eq-rsamy`
+Rearranging gives {eq}`eq-rsamy` ◻
 ````
 
 
 ```{solution} ex-scsp
 
-This is just [fact %s](#fa-xsys).
+This is just [fact %s](#fa-xsys). ◻
 ```
 
 
@@ -1363,7 +1379,7 @@ Take any $\bolda \neq \boldzero$. We need to show that
 
 Since the only vector with zero norm is the zero vector, it now suffices to show that $\boldM_1\boldX_2 \bolda$ is nonzero. From [fact %s](#fa-opt3), we see that $\boldM_1\boldX_2 \bolda = \boldzero$ only when $\boldX_2 \bolda$ is in the column span of $\boldX_1$. Thus, the proof will be complete if we can show that $\boldX_2 \bolda$ is not in the column span of $\boldX_1$.
 
-Indeed, $\boldX_2 \bolda$ is not in the column span of $\boldX_1$. If it were, then we could write $\boldX_1 \boldb = \boldX_2 \bolda$ for some $\boldb \in \RR^{K_1}$. Rearranging, we get $\boldX \boldc = \boldzero$ for some nonzero $\boldc$ (recall $\bolda \neq \boldzero$). This contradicts linear independence of the columns of $\boldX$.
+Indeed, $\boldX_2 \bolda$ is not in the column span of $\boldX_1$. If it were, then we could write $\boldX_1 \boldb = \boldX_2 \bolda$ for some $\boldb \in \RR^{K_1}$. Rearranging, we get $\boldX \boldc = \boldzero$ for some nonzero $\boldc$ (recall $\bolda \neq \boldzero$). This contradicts linear independence of the columns of $\boldX$. ◻
 ````
 
 

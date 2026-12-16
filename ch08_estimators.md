@@ -1342,6 +1342,8 @@ R(\theta) = \EE \{ [ (\theta - \mu) + (\mu - x) ]^2 \}
 ```
 
 Expanding this out and using $\EE[x] = \mu$, we obtain $R(\theta) = (\theta - \mu)^2 + \var x$. Evidently a minimum is obtained when $\theta = \mu$.
+
+◻
 ````
 
 
@@ -1362,7 +1364,7 @@ We can write the minimization problem as
         \right\}
 ```
 
-The first-order condition is $(1 - \tau) F(\xi) + \tau (F(\xi) - 1) = 0$. Simplifying gives $F(\xi)=\tau$, as was to be shown.
+The first-order condition is $(1 - \tau) F(\xi) + \tau (F(\xi) - 1) = 0$. Simplifying gives $F(\xi)=\tau$, as was to be shown. ◻
 ````
 
 
@@ -1378,7 +1380,7 @@ Each $v_n$ is binary, with PMF given by $p(s; \theta) := \theta^s (1 - \theta)^{
         = \sum_{n=1}^N \left[ v_n \log \theta + (1 - v_n) \log (1 - \theta) \right]
 ```
 
-Differentiating with respect to $\theta$ and setting the result equal to zero yields $\hat \theta = \bar v_N$ as claimed.
+Differentiating with respect to $\theta$ and setting the result equal to zero yields $\hat \theta = \bar v_N$ as claimed. ◻
 ````
 
 
@@ -1416,6 +1418,8 @@ Since $\{x_n\}$ is IID, $\lL(x_{n+1}) = f$ and $g$ is a density, we have
         = y_n
         
 ```
+
+◻
 ````
 
 

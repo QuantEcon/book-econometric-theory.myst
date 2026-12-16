@@ -1628,13 +1628,13 @@ Fix nonzero $\boldx \in \RR^N$. Let $\hboldx := \boldx / \| \boldx \|$. Comparin
         = \inner{\hboldx, \boldx}
 ```
 
-Hence $\hboldx$ is the maximizer, as claimed.
+Hence $\hboldx$ is the maximizer, as claimed. ◻
 ````
 
 
 ```{solution} ex-2isls3
 
-This is a bit of a trick question. To solve it, you need to look carefully at the definitions (as always). A linear subspace of $\RR^3$ is a subset of $\RR^3$ with certain properties. $\RR^3$ is a collection of 3-tuples $(x_1, x_2, x_3)$ where each $x_i$ is a real number. Elements of $\RR^2$ are 2-tuples (pairs), and hence not elements of $\RR^3$. Therefore $\RR^2$ is not a subset of $\RR^3$, and, in particular, not a linear subspace of $\RR^3$.
+This is a bit of a trick question. To solve it, you need to look carefully at the definitions (as always). A linear subspace of $\RR^3$ is a subset of $\RR^3$ with certain properties. $\RR^3$ is a collection of 3-tuples $(x_1, x_2, x_3)$ where each $x_i$ is a real number. Elements of $\RR^2$ are 2-tuples (pairs), and hence not elements of $\RR^3$. Therefore $\RR^2$ is not a subset of $\RR^3$, and, in particular, not a linear subspace of $\RR^3$. ◻
 ```
 
 
@@ -1651,12 +1651,16 @@ T\boldzero
         = \boldzero
         
 ```
+
+◻
 ````
 
 
 ```{solution} ex-gmsi
 
 The answer is yes. Suppose, to the contrary, that $\{\gamma \boldx_1, \gamma \boldx_2\}$ is linearly dependent. Then one element can be written as a linear combination of the others. In our setting with only two vectors, this translates to $\gamma \boldx_1 = \alpha \gamma \boldx_2$ for some $\alpha$. Since $\gamma \neq 0$, we can multiply each side by $1/\gamma$ to get $\boldx_1 = \alpha \boldx_2$. This contradicts linear independence of $\{\boldx_1, \boldx_2\}$.
+
+◻
 ```
 
 
@@ -1697,19 +1701,19 @@ There is an easy way to do this: We know that any linearly independent set of 3 
     \end{pmatrix}
 ```
 
-Written as three equations, this says that $-4 \alpha_1 = 0$, $2 \alpha_2 = 0$, and $-1 \alpha_3 = 0$. Hence $\alpha_1 = \alpha_2 = \alpha_3 = 0$, and therefore the set is linearly independent.
+Written as three equations, this says that $-4 \alpha_1 = 0$, $2 \alpha_2 = 0$, and $-1 \alpha_3 = 0$. Hence $\alpha_1 = \alpha_2 = \alpha_3 = 0$, and therefore the set is linearly independent. ◻
 ````
 
 
 ```{solution} ex-inls
 
-Let $S$ and $S'$ be two linear subspaces of $\RR^N$. Fix $\boldx, \boldy \in S \cap S'$ and $\alpha, \beta \in \RR$. We claim that $\boldz := \alpha \boldx + \beta \boldy \in S \cap S'$. To see this, note that since $\boldx, \boldy \in S$ and $S$ is a linear subspace, we have $\boldz \in S$; and since $\boldx, \boldy \in S'$ and $S'$ is a linear subspace, we have $\boldz \in S'$. It follows that $\boldz \in S \cap S'$, as was to be shown.
+Let $S$ and $S'$ be two linear subspaces of $\RR^N$. Fix $\boldx, \boldy \in S \cap S'$ and $\alpha, \beta \in \RR$. We claim that $\boldz := \alpha \boldx + \beta \boldy \in S \cap S'$. To see this, note that since $\boldx, \boldy \in S$ and $S$ is a linear subspace, we have $\boldz \in S$; and since $\boldx, \boldy \in S'$ and $S'$ is a linear subspace, we have $\boldz \in S'$. It follows that $\boldz \in S \cap S'$, as was to be shown. ◻
 ```
 
 
 ```{solution} ex-qalss
 
-If $\bolda := (1, -1, 1)$, then $Q$ is all $\boldx$ with $\inner{\bolda,\boldx} = 0$. This set is a linear subspace of $\RR^3$, as shown in [example %s](#eg-ipwass).
+If $\bolda := (1, -1, 1)$, then $Q$ is all $\boldx$ with $\inner{\bolda,\boldx} = 0$. This set is a linear subspace of $\RR^3$, as shown in [example %s](#eg-ipwass). ◻
 ```
 
 
@@ -1722,6 +1726,8 @@ We are asked to verify the equivalences in [theorem %s](#t-fdlinin) for the set 
 ((ii)$\implies$(iii)) The claim is that when (ii) holds, no vector in $X$ can be written as a linear combination of the others. Suppose, to the contrary, that $\boldx_1 = \alpha_2 \boldx_2 + \cdots + \alpha_K \boldx_K$, say. Let $\boldy \in \Span X$, so that $\boldy = \beta_1 \boldx_1 + \cdots + \beta_K \boldx_K$. If we use the preceding equality to substitute out $\boldx_1$, we get $\boldy$ as a linear combination of $\{\boldx_2, \ldots, \boldx_K\}$ alone. In other words, any element of $\Span X$ is in the span of the proper subset $\{\boldx_2, \ldots, \boldx_K\}$. Contradiction.
 
 ((iii)$\implies$(i)) The final claim is that $\alpha_1 = \cdots = \alpha_K = 0$ whenever $\alpha_1 \boldx_1 + \cdots  + \alpha_K \boldx_K = \boldzero$. Suppose, to the contrary, that there exist scalars with $\alpha_1 \boldx_1 + \cdots  + \alpha_K \boldx_K = \boldzero$ and yet $\alpha_k \neq 0$ for at least one $k$. It follows immediately that $\boldx_k = (1/\alpha_k) \sum_{j \neq k} \alpha_j \boldx_j$. This contradicts (iii).
+
+◻
 ```
 
 
@@ -1732,12 +1738,14 @@ The aim is to prove [fact %s](#fa-slili). Regarding the part (i), let's take $X$
 Regarding (ii), let $X := \{\boldx_1,\ldots, \boldx_K\}$ be linearly independent and suppose that $\boldx_j = \boldzero$. Then by setting $\alpha_k = 0$ for $k\neq j$ and $\alpha_j = 1$, we can form scalars not all equal to zero with $\sum_{k=1}^K \alpha_k \boldx_k = \boldzero$.
 
 Regarding (iii), let $X := \{\boldx_1,\ldots, \boldx_K\} \subset \RR^N$ be linearly independent and let $\boldx_{K+1}$ be any point in $\RR^N$ such that $\boldx_{K+1} \notin \Span X$. The claim is that $X \cup \{\boldx_{K+1}\}$ is linearly independent. Suppose, to the contrary, that there exist $\alpha_1, \ldots, \alpha_K, \alpha_{K+1}$ not all zero such that $\sum_{k=1}^{K+1} \alpha_k \boldx_k = \boldzero$. There are two possibilities for $\alpha_{K+1}$, both of which lead to a contradiction: First, if $\alpha_{K+1} = 0$, then, since $\alpha_1, \ldots, \alpha_K, \alpha_{K+1}$ are not all zero, at least one of $\alpha_1, \ldots, \alpha_K$ are nonzero, and moreover $\sum_{k=1}^K \alpha_k \boldx_k = \sum_{k=1}^{K+1} \alpha_k \boldx_k = \boldzero$. This contradicts our assumption of independence on $X$. Second, if $\alpha_{K+1} \neq 0$, then from $\sum_{k=1}^{K+1} \alpha_k \boldx_k = \boldzero$ we can express $\boldx_{K+1}$ as a linear combination of elements of $X$. This contradicts the hypothesis that $\boldx_{K+1} \notin \Span X$.
+
+◻
 ```
 
 
 ```{solution} ex-ebse
 
-Let $B_1$ and $B_2$ be two bases of $S$, with $K_1$ and $K_2$ elements respectively. By definition, $B_2$ is a linearly independent subset of $S$. Moreover, $S$ is spanned by the set $B_1$, which has $K_1$ elements. Applying [theorem %s](#t-exth), we see that $B_2$ has at most $K_1$ elements. That is, $K_2 \leq K_1$. Reversing the roles of $B_1$ and $B_2$ gives $K_1 \leq K_2$.
+Let $B_1$ and $B_2$ be two bases of $S$, with $K_1$ and $K_2$ elements respectively. By definition, $B_2$ is a linearly independent subset of $S$. Moreover, $S$ is spanned by the set $B_1$, which has $K_1$ elements. Applying [theorem %s](#t-exth), we see that $B_2$ has at most $K_1$ elements. That is, $K_2 \leq K_1$. Reversing the roles of $B_1$ and $B_2$ gives $K_1 \leq K_2$. ◻
 ```
 
 
@@ -1745,7 +1753,7 @@ Let $B_1$ and $B_2$ be two bases of $S$, with $K_1$ and $K_2$ elements respectiv
 
 The aim is to prove [fact %s](#fa-ondsrn). Suppose that $S$ and $S'$ are $K$-dimensional linear subspaces of $\RR^N$ with $S \subset S'$. We claim that $S = S'$. To see this, observe that by the definition of dimension, $S$ is equal to $\Span B$ where $B$ is a set of $K$ linearly independent basis vectors $\{\boldb_1, \ldots, \boldb_K\}$. If $S \neq S'$, then there exists a vector $\boldx \in S'$ such that $\boldx \notin \Span B$. In view of [theorem %s](#t-fdlinin), the set $\{\boldx, \boldb_1, \ldots, \boldb_K\}$ is linearly independent. Moreover, since $\boldx \in S'$ and since $B \subset S \subset S'$, we now have $K+1$ linearly independent vectors inside $S'$. At the same time, being $K$-dimensional, we know that $S'$ is spanned by $K$ vectors. This contradicts [theorem %s](#t-exth).
 
-Regarding part (ii), suppose that $S$ is an $M$-dimensional linear subspace of $\RR^N$ where $M < N$ and yet $S = \RR^N$. Then we have a space $S$ spanned by $M < N$ vectors that also contains the $N$ linearly independent canonical basis vectors. We are led to another contradiction of [theorem %s](#t-exth). Hence $S = \RR^N$ cannot hold.
+Regarding part (ii), suppose that $S$ is an $M$-dimensional linear subspace of $\RR^N$ where $M < N$ and yet $S = \RR^N$. Then we have a space $S$ spanned by $M < N$ vectors that also contains the $N$ linearly independent canonical basis vectors. We are led to another contradiction of [theorem %s](#t-exth). Hence $S = \RR^N$ cannot hold. ◻
 ```
 
 
@@ -1754,6 +1762,8 @@ Regarding part (ii), suppose that $S$ is an $M$-dimensional linear subspace of 
 Regarding part (i), let $B$ be a basis of $\Span X$. By definition, $B$ is a linearly independent subset of $\Span X$. Since $\Span X$ is spanned by $K$ vectors, [theorem %s](#t-exth) implies that $B$ has no more than $K$ elements. Hence, $\dim \Span X \leq K$.
 
 Regarding part (ii), suppose first that $X$ is linearly independent. Then $X$ is a basis for $\Span X$. Since $X$ has $K$ elements, we conclude that $\dim \Span X = K$. Conversely, if $\dim \Span X = K$, then $X$ must be linearly independent. If $X$ were not linearly independent, then there would exist a proper subset $X_0$ of $X$ such that $\Span X_0 = \Span X$. By part (i) of this theorem, we then have $\dim \Span X_0 \leq \# X_0 \leq K - 1$. Therefore $\dim \Span X \leq K - 1$, a contradiction.
+
+◻
 ```
 
 
@@ -1778,7 +1788,7 @@ T^{-1}(\alpha \boldx + \beta \boldy)
          = \alpha T^{-1} \boldx + \beta T^{-1} \boldy
 ```
 
-This chain of equalities confirms {eq}`eq-il`.
+This chain of equalities confirms {eq}`eq-il`. ◻
 ````
 
 
@@ -1815,7 +1825,7 @@ T \text{ onto }
 $$ (eq-lmequiv)
 If $T$ is a bijection, then $T$ is onto and hence $V$ is linearly independent by {eq}`eq-lmequiv`. Conversely, if $V$ is linearly independent then $T$ is both onto and one-to-one by {eq}`eq-lmequiv`. Hence $T$ is a bijection.
 
-Finally, equivalence of linear independence of $V$ and the statement that $V$ forms a basis of $\RR^N$ is immediate from the definition of bases and [theorem %s](#t-bsili).
+Finally, equivalence of linear independence of $V$ and the statement that $V$ forms a basis of $\RR^N$ is immediate from the definition of bases and [theorem %s](#t-bsili). ◻
 ````
 
 
@@ -1824,18 +1834,24 @@ Finally, equivalence of linear independence of $V$ and the statement that $V$ fo
 Regarding part (i), let $K < N$ and let $T \colon \RR^K \to \RR^N$ be linear. $T$ cannot be onto because, if $T$ were onto, then we would have $\range T = \RR^N$, in which case the vectors in $V = \{T\bolde_1, \ldots, T\bolde_K\}$ in [fact %s](#fa-res) would span $\RR^N$, despite having only $K < N$ elements. This is impossible. (Why?)
 
 Regarding part (ii), let $T \colon \RR^K \to \RR^N$ be linear and let $K > N$. Seeking a contradiction, suppose in addition that $T$ is one-to-one. Let $\{\alpha_k\}_{k=1}^K$ be such that $\sum_{k=1}^K \alpha_k T \bolde_k = \boldzero$. By linearity, $T(\sum_{k=1}^K \alpha_k \bolde_k) = \boldzero$, and since $T$ is one-to-one and $T \boldzero = \boldzero$, this in turn implies $\sum_{k=1}^K \alpha_k \bolde_k = \boldzero$. Since the canonical basis vectors are linearly independent, it must be that $\alpha_1 = \cdots = \alpha_K = 0$. From this we conclude that $\{T \bolde_1, \ldots, T\bolde_K\}$ is linearly independent. Thus $\RR^N$ contains $K$ linearly independent vectors, despite the fact that $N < K$. This is impossible by [theorem %s](#t-exth).
+
+◻
 ```
 
 
 ```{solution} ex-orthii
 
 Let $O = \{\boldx_1, \ldots, \boldx_K\} \subset \RR^N$ be an orthogonal set that does not contain $\boldzero$. Let $\alpha_1, \ldots, \alpha_K$ be such that $\sum_{k=1}^K \alpha_k \boldx_k = \boldzero$. We claim that $\alpha_j = 0$ for any $j$. To see that this is so, fix $j$ and take the inner product of both sides of $\sum_{k=1}^K \alpha_k \boldx_k = \boldzero$ with respect to $\boldx_j$ to obtain $\alpha_j \| \boldx_j \|^2 = 0$. Since $\boldx_j \neq \boldzero$, we conclude that $\alpha_j = 0$. The proof is done.
+
+◻
 ```
 
 
 ```{solution} ex-scscez
 
 Let $S \subset \RR^N$. We aim to show that $S \cap S^{\perp} = \{\boldzero\}$. Fix $\bolda \in S \cap S^{\perp}$. Since $\bolda \in S^{\perp}$, we know that $\inner{\bolda, \bolds} = 0$ for any $\bolds \in S$. Since $\bolda \in S$, we have in particular, $\inner{\bolda, \bolda} = \| \bolda \|^2 = 0$. As we saw in [fact %s](#fa-profno), the only such vector is $\boldzero$.
+
+◻
 ```
 
 
@@ -1871,6 +1887,8 @@ Here (i) is immediate, because $\boldP \boldx$ and $\boldP \boldy$ are in $S$ by
 ```
 
 By definition, the projections of $\boldx$ and $\boldy$ are orthogonal to $S$, so we have $\inner{\boldx - \boldP \boldx, \boldz} = \inner{\boldy - \boldP \boldy, \boldz} = 0$. We are done.
+
+◻
 ````
 
 
@@ -1887,12 +1905,16 @@ Let $\boldx = (x_1, x_2, x_3)$ be the closest point in $S$ to $\boldy$. Note tha
 ```
 
 These equations can be expressed more simply as $1 - x_1 = 0$ and $1 - x_2 = 0$. We conclude that $\boldx = (1, 1, 0)$.
+
+◻
 ````
 
 
 ```{solution} ex-prpil2
 
 If $S= \RR^N$, then $\boldP$ is the identity mapping (why?), which is one-to-one. If $S \neq \RR^N$, then take any $\boldx \notin S$. By definition, $\boldy := \boldP \boldx$ is in $S$, and hence $\boldy$ and $\boldx$ are distinct. But $\boldP$ maps elements of $S$ to themselves, so $\boldP\boldy = \boldy = \boldP \boldx$. Hence $\boldP$ is not one-to-one.
+
+◻
 ```
 
 
@@ -1921,12 +1943,14 @@ It follows that $\| \boldx \| - \| \boldy \| \leq \| \boldx - \boldy \|$. A simi
 ```
 
 This is equivalent to $| \| \boldx \| - \| \boldy \| | \leq \| \boldx - \boldy \|$.
+
+◻
 ````
 
 
 ```{solution} ex-pmiz
 
-If $\boldP \boldy = \boldzero$, then $\boldy = \boldP \boldy + \boldM \boldy = \boldM \boldy$. Hence $\boldM$ does not shift $\boldy$. If an orthogonal projection onto a subspace doesn't shift a point, that's because the point is already in that subspace (see [theorem %s](#t-opt2)). In this case the subspace is $S^{\perp}$, and we conclude that $\boldy \in S^{\perp}$.
+If $\boldP \boldy = \boldzero$, then $\boldy = \boldP \boldy + \boldM \boldy = \boldM \boldy$. Hence $\boldM$ does not shift $\boldy$. If an orthogonal projection onto a subspace doesn't shift a point, that's because the point is already in that subspace (see [theorem %s](#t-opt2)). In this case the subspace is $S^{\perp}$, and we conclude that $\boldy \in S^{\perp}$. ◻
 ```
 
 
@@ -1935,12 +1959,14 @@ If $\boldP \boldy = \boldzero$, then $\boldy = \boldP \boldy + \boldM \boldy = \
 To see that $V_k = B_k$ for all $k$, fix $k$ and consider the claim that $V_k \subset B_k$. By definition, $\boldv_k = \boldb_k - \boldP_{k-1} \boldb_k$, and the two terms on the right-hand side lie in $B_k$. Hence $\boldv_k \in B_k$. Since spans increase as we add more elements, it follows that $\boldv_j \in B_k$ for $j \leq k$. In other words, $\{\boldv_1, \ldots, \boldv_k\} \subset B_k$. Since $B_k$ is a linear subspace, we have $V_k \subset B_k$.
 
 An induction argument shows that $B_k \subset V_k$ also holds. Clearly it holds for $k=1$. Suppose that it also holds for $k-1$. From the definition of $\boldv_k$, we have $\boldb_k = \boldP_{k-1} \boldb_k + \boldv_k$. The first term on the right-hand side lies in $B_{k-1}$, which, by our induction hypothesis, satisfies $B_{k-1} \subset V_{k-1} \subset V_k$. The second term on the right-hand side is $\boldv_k$, which obviously lies in $V_k$. Hence both terms are in $V_k$, and therefore $\boldb_k \in V_k$. Using arguments analogous to the end of the last paragraph leads us to $B_k \subset V_k$.
+
+◻
 ```
 
 
 ```{solution} ex-gsst
 
-To show that $\{\boldv_1, \ldots, \boldv_K\}$ is an orthogonal set, it suffices to check that $\boldv_k \perp \boldv_j$ whenever $j < k$. To see this, fix any pair $j < k$. By construction, $\boldv_k \in B_{k-1}^{\perp}$. But, as shown in the solution to [ex. %s](#ex-gsso), $\boldv_j \in B_{k-1}$ must hold. Hence $\boldv_k \perp \boldv_j$.
+To show that $\{\boldv_1, \ldots, \boldv_K\}$ is an orthogonal set, it suffices to check that $\boldv_k \perp \boldv_j$ whenever $j < k$. To see this, fix any pair $j < k$. By construction, $\boldv_k \in B_{k-1}^{\perp}$. But, as shown in the solution to [ex. %s](#ex-gsso), $\boldv_j \in B_{k-1}$ must hold. Hence $\boldv_k \perp \boldv_j$. ◻
 ```
 
 
@@ -1948,7 +1974,7 @@ To show that $\{\boldv_1, \ldots, \boldv_K\}$ is an orthogonal set, it suffices 
 
 Since $\{\boldv_1, \ldots, \boldv_k\}$ is orthogonal, the family $\{\boldu_1, \ldots, \boldu_k\}$ will be orthonormal provided that the norm of each element is 1. This is true by construction, since $\boldu_k := \boldv_k / \| \boldv_k \|$. The only concern is that $\| \boldv_k \| = 0$ might hold for some $k$. But $\boldv_k = \boldzero$ is impossible because, if it was to hold, then by (vii) of [theorem %s](#t-opt2) we would have $\boldb_k \in B_{k-1}$, contradicting linear independence of $\{\boldb_1, \ldots, \boldb_K\}$.
 
-The proof that $\Span\{\boldu_1, \ldots, \boldu_k\} = V_k$ is straightforward and left for you.
+The proof that $\Span\{\boldu_1, \ldots, \boldu_k\} = V_k$ is straightforward and left for you. ◻
 ```
 
 

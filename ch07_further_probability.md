@@ -1239,7 +1239,7 @@ $$ (eq-bprob)
 
 Our aim is to show that the two terms in {eq}`eq-bprob` match the two terms on the right-hand side of {eq}`eq-mhk`.
 
-Using the fact that intersections become products when we switch to indicators ([fact %s](#fa-cbif), page ), we can applying the law of iterated expectations to obtain
+Using the fact that intersections become products when we switch to indicators ([fact %s](#fa-cbif)), we can applying the law of iterated expectations to obtain
 
 ```{math}
 :enumerated: false
@@ -1548,6 +1548,8 @@ Since $x_t$ and $w_{t+1}$ are independent the final term is zero, and we get
         = \frac{1}{1 - a^2} 
         
 ```
+
+◻
 ````
 
 
@@ -1567,7 +1569,7 @@ We aim to show that $\cov[x_t, x_{t+j}] = a^j / (1 - a^2)$. Fix $j \geq 1$ and i
             + \sum_{k=1}^j a^{j-k} \EE[ w_{t+k} ] \EE[ x_t ]
 ```
 
-Since $\EE[w_{t+k}] = 0$, this gives $\cov[x_{t+j}, x_t] = \EE[x_{t+j} x_t] = a^j \EE [x_t^2]$. The process $\{x_t\}$ is identically distributed ([fact %s](#fa-idmp)) with common variance $1/(1 - a^2)$. The result follows.
+Since $\EE[w_{t+k}] = 0$, this gives $\cov[x_{t+j}, x_t] = \EE[x_{t+j} x_t] = a^j \EE [x_t^2]$. The process $\{x_t\}$ is identically distributed ([fact %s](#fa-idmp)) with common variance $1/(1 - a^2)$. The result follows. ◻
 ````
 
 
@@ -1583,7 +1585,7 @@ As shown in [exercise %s](#ex-covsm), we have $\EE[x_t x_{t+j}] = a^j / (1 - a^2
         \leq \frac{2}{T}  \frac{1}{(1-a)(1 - a^2)}
 ```
 
-The term on the right converges to $0$ as $T \to \infty$.
+The term on the right converges to $0$ as $T \to \infty$. ◻
 ````
 
 
@@ -1600,7 +1602,7 @@ Fix $B \in \bB(S)$ and let $P_t$ be the $t$th marginal. By the law of iterated e
         = \EE[ Q(\boldx_t, B) ]
 ```
 
-In other words, $P_{t+1}(B) = \int Q(\bolds, B) P_t(\diff  \bolds)$, as was to be shown.
+In other words, $P_{t+1}(B) = \int Q(\bolds, B) P_t(\diff  \bolds)$, as was to be shown. ◻
 ````
 
 
@@ -1618,6 +1620,8 @@ Next we show that $\EE[ d_{t+1} \given \fF_t ] = 0$. Since $\EE[ m_{t+1} \given 
         = m_t - m_t = 0
         
 ```
+
+◻
 ````
 
 
@@ -1680,7 +1684,7 @@ and $\EE[ \eta_{t+1}^2 \given \fF_t ] = \EE[ \eta_{t+1}^2 ] = \sigma^2$ we now h
         = \gamma_t + \sigma^2 > \gamma_t
 ```
 
-Hence $\{\gamma_t\}$ is not a martingale with respect to $\{\fF_t\}$.
+Hence $\{\gamma_t\}$ is not a martingale with respect to $\{\fF_t\}$. ◻
 ````
 
 
@@ -1697,7 +1701,7 @@ It is clear from {eq}`eq-xaft` that $\{x_t\}$ is adapted to the filtration for a
         = 0
 ```
 
-Hence $\{x_t\}$ is a martingale difference sequence with respect to $\{\fF_t\}$.
+Hence $\{x_t\}$ is a martingale difference sequence with respect to $\{\fF_t\}$. ◻
 ````
 
 
@@ -1713,13 +1717,13 @@ We aim to show that $\lL(x_1, \ldots, x_N) = F$. We have
         = \PP \cap_n \{u_n \leq F_n(s_n)\}
 ```
 
-Since $C$ is the CDF of $u_1, \ldots, u_N$, the right-hand side is equal to $C(F_1(s_1), \ldots, F_N(s_N))$. This is $F(s_1, \ldots, s_N)$ by the definition of $F$.
+Since $C$ is the CDF of $u_1, \ldots, u_N$, the right-hand side is equal to $C(F_1(s_1), \ldots, F_N(s_N))$. This is $F(s_1, \ldots, s_N)$ by the definition of $F$. ◻
 ````
 
 
 ```{solution} ex-sta
 
-The first claim is immediate, since $a \geq 0$ implies that $f(x) = ax$ is an order preserving transform. The second claim is just algebra. You've made it this far through the book, so I guess you don't need my help with that.
+The first claim is immediate, since $a \geq 0$ implies that $f(x) = ax$ is an order preserving transform. The second claim is just algebra. You've made it this far through the book, so I guess you don't need my help with that. ◻
 ```
 
 

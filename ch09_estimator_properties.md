@@ -1198,7 +1198,7 @@ Let $s^2_N$, $\boldx$ and $\mu$ be as stated in the exercise. Here's one way to 
             \sum_{n=1}^N (x_n - \bar x_N)^2
 ```
 
-Some minor rearrangements give {eq}`eq-sn2e`.
+Some minor rearrangements give {eq}`eq-sn2e`. ◻
 ````
 
 
@@ -1219,6 +1219,8 @@ To this end, recall from [example %s](#eg-pvonesr) that if $S := \Span\{\boldone
 s^2_N = \frac{\sigma^2 \boldxi^\T \boldM \boldxi }{N}
         
 ```
+
+◻
 ````
 
 
@@ -1271,7 +1273,7 @@ Differentiating shows that density $p$ of $z$ on the interval $[0,\theta]$ is $p
         = \mu
 ```
 
-In other words, the estimator is unbiased.
+In other words, the estimator is unbiased. ◻
 ````
 
 
@@ -1286,7 +1288,7 @@ Adding and subtracting $\EE[\hat \gamma]$, we get
             = \EE[ (\hat \gamma - \EE[\hat \gamma] + \EE[\hat \gamma] - \gamma)^2 ]
 ```
 
-Expanding the square and minor manipulations yield the desired result.
+Expanding the square and minor manipulations yield the desired result. ◻
 ````
 
 
@@ -1311,7 +1313,7 @@ under the conditions of [example %s](#eg-ssdcan). Letting $g(x) = \sqrt{x}$ and 
         \tod \nN\left(0, g'(\sigma^2)^2 (m_4 - \sigma^4) \right)
 ```
 
-The result follows.
+The result follows. ◻
 ````
 
 
@@ -1328,6 +1330,8 @@ w_N
 ```
 
 Since $\sigma_N \toprob \sigma$ by assumption, [fact %s](#fa-reconpro) yields $\sigma / \sigma_N \toprob \sigma / \sigma = 1$. Applying the central limit theorem and Slutsky's theorem ([fact %s](#fa-slut)) together, we then have $w_N \tod z \sim \nN(0,1)$. By the continuous mapping theorem ([fact %s](#fa-cmtetc)), $y_N = w_N^2$ converges in distribution to $z^2$. As discussed in {ref}`ss-pnd`, the distribution of $z^2$ is $\chi^2(1)$.
+
+◻
 ````
 
 
@@ -1348,7 +1352,7 @@ $$ (eq-sfco)
         \leq \PP\{ \sqrt{N} | \hat \theta_N - \theta| > M \}
 ```
 
-Taking $N \to \infty$, applying asymptotic normality, the continuous mapping theorem ([fact %s](#fa-cmtetc)) and the definition of $M$ gives {eq}`eq-sfco`.
+Taking $N \to \infty$, applying asymptotic normality, the continuous mapping theorem ([fact %s](#fa-cmtetc)) and the definition of $M$ gives {eq}`eq-sfco`. ◻
 ````
 
 
@@ -1367,6 +1371,8 @@ Regarding asymptotic normality, suppose that $\boldtheta \mapsto p(y, \boldtheta
             \nabla_{\boldtheta} p(y, \boldtheta_0))
         
 ```
+
+◻
 ````
 
 
@@ -1385,7 +1391,7 @@ The minimization problem in [example %s](#eg-mmed2) can alternatively be written
             \right\}
 ```
 
-Differentiating with respect to $a$, setting the result to zero, and using the fact that the posterior is a density gives {eq}`eq-mmed2`.
+Differentiating with respect to $a$, setting the result to zero, and using the fact that the posterior is a density gives {eq}`eq-mmed2`. ◻
 ````
 
 

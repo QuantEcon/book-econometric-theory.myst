@@ -1825,25 +1825,27 @@ Show that if $\boldA$ is positive definite, then there exists a symmetric matrix
 
 ```{solution} ex-iai
 
-Let $\boldA$ be a nonsingular matrix. Being nonsingular, $\boldA$ is invertible, with inverse $\boldA^{-1}$. By the definition of the inverse, we have $\boldA \boldA^{-1} = \boldA^{-1} \boldA = \boldI$, where $\boldI$ is the identity. This tells us directly that $\boldA$ is an inverse for $\boldA^{-1}$. Hence $\boldA^{-1}$ is invertible, which is equivalent to nonsingularity.
+Let $\boldA$ be a nonsingular matrix. Being nonsingular, $\boldA$ is invertible, with inverse $\boldA^{-1}$. By the definition of the inverse, we have $\boldA \boldA^{-1} = \boldA^{-1} \boldA = \boldI$, where $\boldI$ is the identity. This tells us directly that $\boldA$ is an inverse for $\boldA^{-1}$. Hence $\boldA^{-1}$ is invertible, which is equivalent to nonsingularity. ◻
 ```
 
 
 ```{solution} ex-ipde
 
 Let $\boldA$ be positive definite and consider the following: If $\boldA$ is singular, then there exists nonzero $\boldx$ with $\boldA \boldx = \boldzero$ (see [fact %s](#fa-exinv)). But then $\boldx^\T \boldA \boldx = 0$ for nonzero $\boldx$. Contradiction.
+
+◻
 ```
 
 
 ```{solution} ex-ipde0
 
-If $\boldx = \bolde_n$, then $\boldx^\T\boldA\boldx = a_{nn}$. The claim follows.
+If $\boldx = \bolde_n$, then $\boldx^\T\boldA\boldx = a_{nn}$. The claim follows. ◻
 ```
 
 
 ```{solution} ex-ui
 
-Let $\boldA$, $\boldx$ and $\boldz$ be as stated in the question. Suppose, to the contrary, that $\boldA \boldx = \boldA \boldz$. Then $\boldA (\boldx -  \boldz) = \boldzero$, which, by [fact %s](#fa-frie), implies $\boldx - \boldz = \boldzero$, or $\boldx = \boldz$. Contradiction.
+Let $\boldA$, $\boldx$ and $\boldz$ be as stated in the question. Suppose, to the contrary, that $\boldA \boldx = \boldA \boldz$. Then $\boldA (\boldx -  \boldz) = \boldzero$, which, by [fact %s](#fa-frie), implies $\boldx - \boldz = \boldzero$, or $\boldx = \boldz$. Contradiction. ◻
 ```
 
 
@@ -1852,18 +1854,24 @@ Let $\boldA$, $\boldx$ and $\boldz$ be as stated in the question. Suppose, to th
 Let $\boldA$ be a nonsingular matrix and let $T$ be the linear map associated with $\boldA$ via $T\boldx = \boldA \boldx$. Since $A$ is nonsingular, $T$ is also, by definition, nonsingular and hence, by [fact %s](#fa-nsins), has a nonsingular inverse $T^{-1}$. Being nonsingular, $T^{-1}$ is necessarily linear, and hence, by [theorem %s](#t-lmaeq), there exists a matrix $\boldB$ such that $T^{-1} \boldx = \boldB \boldx$ for all $\boldx$. By the definition of the inverse, we have $\boldA \boldB \boldx = T ( T^{-1} (\boldx )) = \boldx = \boldI \boldx$. Since this holds for any $\boldx$, we have $\boldA \boldB = \boldI$ (see [ex. %s](#ex-ictz)). A similar argument shows that $\boldB \boldA = \boldI$.
 
 Regarding the second claim, $\boldA^{-1} \boldb$ is a solution to $\boldA \boldx = \boldb$, since $\boldA \boldA^{-1} \boldb = \boldI \boldb = \boldb$. Uniqueness follows from [fact %s](#fa-exinv) (and, in particular, the fact that nonsingularity of $\boldA$ includes the implication that the map $\boldx \mapsto \boldA \boldx$ is one-to-one).
+
+◻
 ```
 
 
 ```{solution} ex-iosol
 
 Since the columns of $\boldA$ consist of $K$ vectors in $\RR^N$, the fact that $K > N$ implies that not all of the columns of $\boldA$ are linearly independent. (Recall [theorem %s](#t-exth).) It follows that $\boldA \boldz = \boldzero$ for some nonzero $\boldz$ in $\RR^K$, and hence $\boldA \lambda \boldz = \boldzero$ for any scalar $\lambda$. Now suppose that some $\boldx$ solves $\boldA \boldx = \boldb$. Then, for any $\lambda \in \RR$, we have $\boldA \boldx + \boldA \lambda \boldz = \boldA (\boldx + \lambda \boldz) = \boldb$. This proves the claim.
+
+◻
 ```
 
 
 ```{solution} ex-aaid
 
 The solutions are as follows: (1) $\boldI$ is full column rank because its columns are the canonical basis vectors, which are independent. (2) By definition, $\boldB$ is the inverse of $\boldA$ if $\boldB \boldA = \boldA \boldB = \boldI$. It follows immediately that $\boldI$ is the inverse of itself. (3) A sufficient condition is $\alpha > 0$. If this holds, then given $\boldx \neq \boldzero$, we have $\boldx^\T \alpha \boldI \boldx = \alpha \| \boldx \|^2 > 0$.
+
+◻
 ```
 
 
@@ -1900,6 +1908,8 @@ Second, $\boldX \boldX = \boldI$ because
 ```
 
 The second last equality is due to the assumption that $\boldu^\T \boldu = \| \boldu \|^2 = 1$.
+
+◻
 ````
 
 
@@ -1920,13 +1930,13 @@ Let $\boldA$ be $N \times N$ and let $\boldI$ be the $N \times N$ identity. We h
 \end{aligned}
 ```
 
-In other words, $\lambda$ is an eigenvalue of $\boldA$.
+In other words, $\lambda$ is an eigenvalue of $\boldA$. ◻
 ````
 
 
 ```{solution} ex-onsiei
 
-Suppose that $\boldA$ is both idempotent and nonsingular. From idempotence we have $\boldA \boldA = \boldA$. Premultiplying by $\boldA^{-1}$ gives $\boldA = \boldI$.
+Suppose that $\boldA$ is both idempotent and nonsingular. From idempotence we have $\boldA \boldA = \boldA$. Premultiplying by $\boldA^{-1}$ gives $\boldA = \boldI$. ◻
 ```
 
 
@@ -1955,6 +1965,8 @@ The claim is true because
         
 \end{aligned}
 ```
+
+◻
 ````
 
 
@@ -1962,7 +1974,7 @@ The claim is true because
 
 Let $\boldQ$ be an orthogonal matrix with columns $\boldu_1, \ldots, \boldu_N$. By the definition of matrix multiplication, the $m, n$th element of $\boldQ^\T \boldQ$ is $\boldu_m^\T \boldu_n$, which is $1$ if $m=n$ and zero otherwise. Hence $\boldQ^\T \boldQ = \boldI$. It follows from [fact %s](#fa-lrinv) that $\boldQ^\T$ is the inverse of $\boldQ$.
 
-To see that $\det \boldQ \in \{-1, 1\}$, apply the results of [fact %s](#fa-detfacts) and [fact %s](#fa-owtra2) to the equality $\boldQ^\T \boldQ = \boldI$ to obtain $\det(\boldQ)^2 = 1$. The claim follows.
+To see that $\det \boldQ \in \{-1, 1\}$, apply the results of [fact %s](#fa-detfacts) and [fact %s](#fa-owtra2) to the equality $\boldQ^\T \boldQ = \boldI$ to obtain $\det(\boldQ)^2 = 1$. The claim follows. ◻
 ```
 
 
@@ -1991,7 +2003,7 @@ Conversely, suppose that $\boldA$ is positive definite. Fix $n \leq N$ and set $
         > 0
 ```
 
-Since $n$ was arbitrary, all eigenvalues are positive.
+Since $n$ was arbitrary, all eigenvalues are positive. ◻
 ````
 
 
@@ -2011,6 +2023,8 @@ Fixing $\boldx, \boldy \in \RR^N$ and letting $\boldz := \boldx - \boldy$ we hav
         = \| \boldx - \boldy \|^2
         
 ```
+
+◻
 ````
 
 
@@ -2028,6 +2042,8 @@ If $N = K$, then, in view of the full column rank assumption and [theorem %s](#t
 ```
 
 This is the solution to the system $\boldA \boldx = \boldb$ when $\boldA$ is square and invertible.
+
+◻
 ````
 
 
@@ -2051,7 +2067,7 @@ Recalling [fact %s](#fa-lmpt), we rearrange to get
         = \trace \boldI
 ```
 
-where $\boldI$ is the $K \times K$ identity. The claim follows.
+where $\boldI$ is the $K \times K$ identity. The claim follows. ◻
 ````
 
 
@@ -2068,6 +2084,8 @@ Let $\boldA = \boldB^\T \boldB$. It suffices to show that $\boldA$ is positive d
 ```
 
 By the properties of norms, the last term is zero only when $\boldB \boldb = \boldzero$. But this is not true because $\boldb \neq \boldzero$ and $\boldB$ is full column rank (see [theorem %s](#t-fdlinin)).
+
+◻
 ````
 
 
@@ -2106,6 +2124,8 @@ This is true because if $\boldx \in \RR^K$, then
         = 0
         
 ```
+
+◻
 ````
 
 
@@ -2121,6 +2141,8 @@ These are straightforward. For example,
         = \boldzero
         
 ```
+
+◻
 ````
 
 
@@ -2136,24 +2158,32 @@ Let $\boldA$, $\boldQ$, $\boldR$ and $\boldb \in \RR^N$ be as in the statement o
 ```
 
 After simplifying, we see it suffices to show that $\boldA (\boldA^\T \boldA)^{-1} \boldA^\T = \boldQ \boldQ^\T$. Since $\boldA$ and $\boldQ$ have the same column space, this follows from [theorem %s](#t-projon).
+
+◻
 ````
 
 
 ```{solution} ex-pcsin
 
 Regarding (i), the expression for $\boldP \boldy$ given in [exercise %s](#ex-pcsin) can also be written as $\boldx (\boldx^\T\boldx)^{-1} \boldx^\T\boldy$. Since $\boldx$ is a basis for $\Span\{\boldx\}$, the validity of this expression as the projection onto $\Span\{\boldx\}$ follows immediately from [theorem %s](#t-projon). Regarding (ii), recall that orthogonal projections contract norms, so that, in particular, $\| \boldP \boldy \| \leq \| \boldy \|$ must hold. Using our expression for $\boldP \boldy$ from (i) and rearranging gives the desired bound $|\boldx^\T \boldy | \leq  \| \boldx \| \| \boldy \|$.
+
+◻
 ```
 
 
 ```{solution} ex-lsiosol
 
 By the definition of orthogonal projection, $\boldP\boldb \in \colspace \boldA$, and hence there exists a vector $\boldx$ such that $\boldP\boldb = \boldA \boldx$. Since $\boldA$ has linearly dependent columns, there exists a nonzero vector $\bolda$ such that $\boldA \bolda = \boldzero$. Hence $\boldA \lambda \bolda = \boldzero$ for all $\lambda \in \RR$. For each such $\lambda$ we have $\boldP\boldb = \boldA \boldx = \boldA \boldx + \boldA \lambda \bolda = \boldA (\boldx + \lambda \bolda)$. This proves the claim.
+
+◻
 ```
 
 
 ```{solution} ex-eigid
 
 By the spectral decomposition theorem, we know that $\boldA = \boldQ \boldLambda \boldQ^\T$ where $\boldQ$ is an orthogonal matrix and $\boldLambda$ is the diagonal matrix formed from the eigenvalues of $\boldA$. It follows that $\boldA^2 = \boldQ \boldLambda^2 \boldQ^\T$ and, since $\boldA$ is idempotent, that $\boldQ \boldLambda \boldQ^\T =  \boldQ \boldLambda^2 \boldQ^\T$. From this we obtain $\boldLambda = \boldLambda^2$. For diagonal matrices, powers are obtained by taking powers of the diagonal elements, from which we get $\lambda_n = \lambda^2_n$ for any eigenvalue $\lambda_n$. Hence $\lambda_n \in \{0, 1\}$ as claimed.
+
+◻
 ```
 
 

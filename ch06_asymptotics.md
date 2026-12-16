@@ -739,7 +739,7 @@ What is the asymptotic distribution of $\{y_N\}$?
 
 From the definition, $x_n \toprob 0$ means that, given any $\delta > 0$, we have $\PP \{ |x_n| > \delta \} \to 0$. If $x_n = y$ for all $n$ and $\PP\{y = -1\} = \PP\{y = 1\} = 0.5$, then this fails for $\delta := 1/2$, say, since $\PP \{ |x_n| > 1/2 \} = 1$ for all $n$.
 
-However, if $\PP\{y = 0\} = 1$, then for any $\delta > 0$ we have $\PP \{ |x_n| > \delta \} = \PP \{ |y| > \delta \} = 0$. This sequence is constant at zero and hence $x_n \toprob 0$ holds.
+However, if $\PP\{y = 0\} = 1$, then for any $\delta > 0$ we have $\PP \{ |x_n| > \delta \} = \PP \{ |y| > \delta \} = 0$. This sequence is constant at zero and hence $x_n \toprob 0$ holds. ◻
 ```
 
 
@@ -769,7 +769,7 @@ By monotonicity and subadditivity of $\PP$, we then have
         + \PP\{ \| \boldy_n - \boldy\| > \delta/2 \}
 ```
 
-By hypothesis, both terms on the right-hand side converge to zero in $n$. Hence $\boldx_n + \boldy_n \toprob \boldx + \boldy$ as claimed.
+By hypothesis, both terms on the right-hand side converge to zero in $n$. Hence $\boldx_n + \boldy_n \toprob \boldx + \boldy$ as claimed. ◻
 ````
 
 
@@ -793,13 +793,13 @@ Using monotonicity of $\PP$ now gives
         \leq \PP\{ \|\boldx_n - \boldx \| > \delta/\| \bolda \|\}
 ```
 
-Since $\boldx_n \toprob \boldx$, the right-hand side converges to zero.
+Since $\boldx_n \toprob \boldx$, the right-hand side converges to zero. ◻
 ````
 
 
 ```{solution} ex-cdnicp
 
-On one hand, if $\{x_n\}$ and $x$ are IID and $\nN(0, 1)$, then $\lL(x_n) = \lL(x)$ for all $n$, and hence $x_n \tod x$. On the other hand, $\lL(x_n - x) = \nN(0,2)$ for all $n$. Hence $\PP\{ |x_n - x| \geq \delta\}$ is a positive constant for any $\delta > 0$, and $x_n \toprob x$ fails.
+On one hand, if $\{x_n\}$ and $x$ are IID and $\nN(0, 1)$, then $\lL(x_n) = \lL(x)$ for all $n$, and hence $x_n \tod x$. On the other hand, $\lL(x_n - x) = \nN(0,2)$ for all $n$. Hence $\PP\{ |x_n - x| \geq \delta\}$ is a positive constant for any $\delta > 0$, and $x_n \toprob x$ fails. ◻
 ```
 
 
@@ -815,7 +815,7 @@ Define
         \lL(\boldz) = \nN(\boldzero, \Sigma)
 ```
 
-We need to show that $\boldz_N \tod \boldz$. To do this, we apply the Cramér–Wold device ([fact %s](#fa-cmtetc), page ) and the scalar CLT ([theorem %s](#t-clt0), page ). To begin, fix $\bolda \in \RR^K$. Observe that
+We need to show that $\boldz_N \tod \boldz$. To do this, we apply the Cramér–Wold device ([fact %s](#fa-cmtetc)) and the scalar CLT ([theorem %s](#t-clt0)). To begin, fix $\bolda \in \RR^K$. Observe that
 
 ```{math}
 :enumerated: false
@@ -842,7 +842,7 @@ the scalar CLT yields
 \bolda^\T \boldz_N \tod \nN(0, \bolda^\T \Sigma \bolda)
 ```
 
-Since $\lL(\bolda^\T \boldz) = \nN(0, \bolda^\T \Sigma \bolda)$, we have shown that $\bolda^\T \boldz_N \tod \bolda^\T \boldz$. Since $\bolda$ was arbitrary, the Cramér–Wold device tells us that $\boldz_N$ converges in distribution to $\boldz$.
+Since $\lL(\bolda^\T \boldz) = \nN(0, \bolda^\T \Sigma \bolda)$, we have shown that $\bolda^\T \boldz_N \tod \bolda^\T \boldz$. Since $\bolda$ was arbitrary, the Cramér–Wold device tells us that $\boldz_N$ converges in distribution to $\boldz$. ◻
 ````
 
 
@@ -867,6 +867,8 @@ y_N = \| \sqrt{N} \bar \boldx_N \|^2 \tod \| \boldz \|^2 =
 ```
 
 From [fact %s](#fa-ssnac), we conclude that $y_N \tod \chi^2(K)$.
+
+◻
 ````
 
 

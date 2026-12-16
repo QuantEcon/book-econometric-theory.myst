@@ -812,7 +812,7 @@ Assume the conditions of [fact %s](#fa-ctdr). Let $s_N^2$ be the sample variance
         \sqrt{\frac{N-1}{N s^2_N /\sigma^2}}
 ```
 
-has a $t$ distribution with $N-1$ degrees of freedom. Some algebra gives {eq}`eq-cisk2`.
+has a $t$ distribution with $N-1$ degrees of freedom. Some algebra gives {eq}`eq-cisk2`. ◻
 ````
 
 
@@ -832,6 +832,8 @@ We aim to show that $(\hat \theta_N - \theta)/\se(\hat \theta_N)$ converges in d
 ```
 
 Using the various rules for convergence in probability and distribution (check them carefully—see [facts %s](#fa-reconpro) and [%s](#fa-cmtetc)) we obtain $\xi_N \tod Z \sim \nN(0,1)$ and $\eta_N \toprob 1$. Applying Slutsky's theorem now gives $\xi_N \eta_N \tod Z$, as was to be shown.
+
+◻
 ````
 
 
@@ -848,7 +850,7 @@ Fix $\alpha \in (0, 1)$, and let $z \sim \nN(0,1)$. In view of {eq}`eq-symcdf`, 
         = \alpha
 ```
 
-This confirms {eq}`eq-asmposa`, and the exercise is done.
+This confirms {eq}`eq-asmposa`, and the exercise is done. ◻
 ````
 
 

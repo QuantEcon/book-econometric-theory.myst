@@ -871,13 +871,15 @@ Let $f$ and $g$ be any two densities on $\RR^J$. By the triangle inequality, for
         =  f(\bolds)  +  g(\bolds)
 ```
 
-Integrating both sides of this inequality gives $\| f - g \|_1 \leq 2$.
+Integrating both sides of this inequality gives $\| f - g \|_1 \leq 2$. ◻
 ````
 
 
 ```{solution} ex-pti
 
 Fix densities $f, g$ and $h$ on $\RR^d$. Pick any $\bolds \in \RR^d$. By the scalar triangle inequality, we have $|f(\bolds) - g(\bolds) | \leq |f(\bolds) - h(\bolds)| + |h(\bolds) - g(\bolds) |$. As per the hint in [exercise %s](#ex-l1wd), integration preserves this bound. This gives the triangle inequality in $L_1$.
+
+◻
 ```
 
 
@@ -898,7 +900,7 @@ By Pinsker's inequality and [exercise %s](#ex-normkl), we have
         - \frac{1}{2}
 ```
 
-Since $\bar x_N \toprob \mu$ and $s_N \toprob \sigma$ (see {ref}`ss-ape`), applying the rules in [fact %s](#fa-reconpro), we have $\delta_N \toprob 0$. The claim follows.
+Since $\bar x_N \toprob \mu$ and $s_N \toprob \sigma$ (see {ref}`ss-ape`), applying the rules in [fact %s](#fa-reconpro), we have $\delta_N \toprob 0$. The claim follows. ◻
 ````
 
 
@@ -914,7 +916,7 @@ The nonnegativity of $\hat f$ is obvious. To show that $\int \hat f(s) \diff s =
         = h \int K (u) \diff u
 ```
 
-Since $K$ is a density, the proof is done.
+Since $K$ is a density, the proof is done. ◻
 ````
 
 
@@ -931,7 +933,7 @@ Fix $s' \in \RR$. By the law of total probability we have
          = \sum_{n=1}^N \PP\{y \leq s' - s_n \} p_n
 ```
 
-Differentiating with respect to $s'$ gives the stated form for the density of $z$.
+Differentiating with respect to $s'$ gives the stated form for the density of $z$. ◻
 ````
 
 
@@ -949,7 +951,7 @@ K_h(\bolds) = (2 \pi)^{-d/2} \det(h^2 \boldSigma)^{-1/2}
         \right\}
 ```
 
-Applying scalar multiple rules for inverses and determinants (see page  and page ), we can also write this as
+Applying scalar multiple rules for inverses and determinants (see {prf:ref}`fa-bpiv` and {prf:ref}`fa-detfacts`), we can also write this as
 
 ```{math}
 :enumerated: false
@@ -962,13 +964,13 @@ K_h(\bolds) =  \frac{1}{h^d}
         \right\}
 ```
 
-That is, $K_h(\bolds) := \frac{1}{h^d} K ( \frac{\bolds}{h} )$, where $K$ is the density of $\nN(\boldmu, \boldSigma)$.
+That is, $K_h(\bolds) := \frac{1}{h^d} K ( \frac{\bolds}{h} )$, where $K$ is the density of $\nN(\boldmu, \boldSigma)$. ◻
 ````
 
 
 ```{solution} ex-dnfr
 
-The full rank assumption is not necessary because the matrix $\boldZ := \boldX^\T \boldX + \lambda \boldI$ is always invertible. To show this it suffices to show that $\boldZ$ is positive definite. This is not difficult to verify using the definition.
+The full rank assumption is not necessary because the matrix $\boldZ := \boldX^\T \boldX + \lambda \boldI$ is always invertible. To show this it suffices to show that $\boldZ$ is positive definite. This is not difficult to verify using the definition. ◻
 ```
 
 

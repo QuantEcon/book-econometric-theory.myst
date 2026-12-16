@@ -234,6 +234,8 @@ Appealing to [fact %s](#fa-cmtetcv1) once more, we obtain
             \toprob \Sigmax^{-1} \, \boldzero = \boldzero
         
 ```
+
+◻
 ````
 
 
@@ -896,6 +898,8 @@ v
 ```
 
 Here the first equality follows from the discussion of correlation in {ref}`ss-larlln`. Simplifying the right-hand side gives $v = 1/(1-a)^2$ as claimed.
+
+◻
 ````
 
 
@@ -964,7 +968,7 @@ $$
         =  2 v^2 + 2 \sum_{t=1}^{\infty} 2 a^{2t} v^2
         =  2 v^2 + 4 \frac{a^2}{1 - a^2} v^2
 $$
-Using $v = 1/(1-a^2)$ and working through the remaining algebra will get you to the expression for $\gamma^2$ in {eq}`eq-mansv`.
+Using $v = 1/(1-a^2)$ and working through the remaining algebra will get you to the expression for $\gamma^2$ in {eq}`eq-mansv`. ◻
 ````
 
 
@@ -998,7 +1002,7 @@ $$
 \frac{1}{T} \sum_{t=1}^T x_t^2 \toprob 
             \Sigmax = \EE[ x_t^2 ]
 $$ (eq-ztarll)
-Since the conditions of [theorem %s](#t-umspt) are satisfied, the convergence in {eq}`eq-ztarll` is valid.
+Since the conditions of [theorem %s](#t-umspt) are satisfied, the convergence in {eq}`eq-ztarll` is valid. ◻
 ````
 
 
@@ -1033,6 +1037,8 @@ On one hand, if $s = t$, then $\EE[ u_t^2 \given \boldx_1, \ldots,\boldx_t] = \E
         
 \end{aligned}
 ```
+
+◻
 ````
 
 
@@ -1063,7 +1069,7 @@ In other words, $\boldD \boldz$ is standard normal. As a result, $\| \boldD \bol
         \tod \| \boldD \boldz \|^2 \sim \chi^2(K)
 ```
 
-This is equivalent to {eq}`eq-adqbt`.
+This is equivalent to {eq}`eq-adqbt`. ◻
 ````
 
 
@@ -1097,7 +1103,7 @@ Applying the delta method combined with the result in [exercise %s](#ex-avmsarv)
         \gamma^2 := 2 \frac{1 + a^2}{(1 - a^2)^3}
 ```
 
-Using the definition of $v$ and a bit of algebra leads to the expression on the right-hand side of {eq}`eq-rsavarx`.
+Using the definition of $v$ and a bit of algebra leads to the expression on the right-hand side of {eq}`eq-rsavarx`. ◻
 ````
 
 
