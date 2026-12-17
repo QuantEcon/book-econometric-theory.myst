@@ -277,7 +277,7 @@ R(\ell)
 ````
 
 
-Here $f^*$ is the regression function and $\boldb^* = \Sigmax^{-1} \, \EE[\boldx \, y]$ is the vector of coefficients in the best linear predictor . $R(f)$ is the prediction risk of $f$ and expectations are taken under the unknown joint distribution $P$ of the pairs $(\boldx, y)$.
+Here $f^*$ is the regression function and $\boldb^* = \Sigmax^{-1} \, \EE[\boldx \, y]$ is the vector of coefficients in the best linear predictor (see {eq}`eq-mpr`). $R(f)$ is the prediction risk of $f$ and expectations are taken under the unknown joint distribution $P$ of the pairs $(\boldx, y)$.
 
 The proof of [theorem %s](#t-dclee) is given in {ref}`ss-rpro`. For now let's look at interpretation. The general question is how well we can generalize (i.e., reduce prediction risk) using linear functions. {prf:ref}`t-dclee` decomposes the prediction risk of an arbitrary linear predictor $\ell (\boldx) = \boldx^\T \boldb$ into three terms:
 
@@ -618,7 +618,7 @@ The Frisch–Waugh–Lovell (FWL) theorem yields an expression for an arbitrary 
 
 - $\boldP_1 := \proj ( \colspace \boldX_1)$, and
 
-- $\boldM_1 := \boldI - \boldP_1 =$ the corresponding residual projection.
+- $\boldM_1 := \boldI - \boldP_1 =$ the corresponding residual projection (see {eq}`eq-ann0`).
 
 ```{prf:theorem} FWL theorem
 :label: t-fwl
@@ -665,7 +665,7 @@ The first term on the right-hand side is zero by [fact %s](#fa-anox). The last t
         = \boldzero
 ```
 
-In the first equality, we used the usual property of transposes ([fact %s](#fa-owtra)); in the second, we used symmetry of $\boldM$ and $\boldM_1$; in the third, we used [fact %s](#fa-subsub2); and in the fourth, we used [fact %s](#fa-anox) again (which tells us that $\boldM$ maps all columns of $\boldX$, and hence all columns of $\boldX_2$, to the zero vector).
+In the first equality, we used the usual property of transposes ([fact %s](#fa-owtra)); in the second, we used symmetry of $\boldM$ and $\boldM_1$ (see {prf:ref}`fa-pmsi`); in the third, we used [fact %s](#fa-subsub2); and in the fourth, we used [fact %s](#fa-anox) again (which tells us that $\boldM$ maps all columns of $\boldX$, and hence all columns of $\boldX_2$, to the zero vector).
 
 In light of the above, {eq}`eq-mbmx` becomes $\boldX_2^\T \boldM_1 \boldy = \boldX_2 ^\T\boldM_1 \boldX_2 \hboldbeta_2$. To go from this equation to {eq}`eq-fwle`, we just need to check that the matrix premultiplying $\hboldbeta_2$ is nonsingular. The proof is left as an exercise ([ex. %s](#ex-fpfwl)). ◻
 ````

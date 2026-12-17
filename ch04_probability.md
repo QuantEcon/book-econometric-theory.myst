@@ -1326,7 +1326,7 @@ Cauchy densities
 ````{prf:example}
 :label: eg-udist
 
-The $U[a, b]$ distribution is represented by the density
+The $U[a, b]$ distribution (see {prf:ref}`eg-udist0`) is represented by the density
 
 ```{math}
 :enumerated: false
@@ -1685,7 +1685,7 @@ Not surprisingly, the inverse of $F$ is also called the **quantile function**.
 
 ```{prf:example}
 
-The quantile function associated with the standard Cauchy distribution is $F^{-1}(\tau) = \tan [\pi(\tau - 1/2)]$. {numref}`f-cauchy_quant` illustrates. The horizontal axis is $\tau \in (0, 1)$.
+The quantile function associated with the standard Cauchy distribution (see {prf:ref}`eg-cauchy_cdf`) is $F^{-1}(\tau) = \tan [\pi(\tau - 1/2)]$. {numref}`f-cauchy_quant` illustrates. The horizontal axis is $\tau \in (0, 1)$.
 ```
 
 

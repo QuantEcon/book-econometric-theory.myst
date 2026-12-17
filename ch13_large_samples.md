@@ -1092,7 +1092,7 @@ We take as our estimator $a^*_T$ the statistic $g(s^2_T)$, where $s^2_T$ is the 
         = \sqrt{T} \{ g(s^2_T) - g(v) \}
 ```
 
-Applying the delta method combined with the result in [exercise %s](#ex-avmsarv) we have
+Applying the delta method (see {prf:ref}`t-dm`) combined with the result in [exercise %s](#ex-avmsarv) we have
 
 ```{math}
 :enumerated: false

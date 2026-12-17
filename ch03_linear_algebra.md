@@ -1002,7 +1002,7 @@ for every matrix $\boldB$ such that the columns of $\boldB$ form a basis of $S$.
 
 This result generalizes [fact %s](#fa-projon), which pertains to projection onto the span of an orthonormal basis. The expression in {eq}`eq-projb` is more complex, but at the same time it applies to any basis, orthonormal or otherwise. We further explore the connection between the two results in {ref}`ss-gso`. For the proof of [theorem %s](#t-projon) see [exercise %s](#ex-projon) and its solution.
 
-The construction of $\boldP$ in {eq}`eq-projb` implicitly assumes that $\boldB^\T \boldB$ is nonsingular. This is justified because $\boldB$ has full column rank (see [ex. %s](#ex-fr)). As usual, we let $\boldM = \boldI - \boldP$ denote the residual projection.
+The construction of $\boldP$ in {eq}`eq-projb` implicitly assumes that $\boldB^\T \boldB$ is nonsingular. This is justified because $\boldB$ has full column rank (see [ex. %s](#ex-fr)). As usual, we let $\boldM = \boldI - \boldP$ denote the residual projection (see {eq}`eq-ann0`).
 
 ```{prf:example}
 :label: eg-pvonepm
@@ -2181,7 +2181,7 @@ By the definition of orthogonal projection, $\boldP\boldb \in \colspace \boldA$,
 
 ```{solution} ex-eigid
 
-By the spectral decomposition theorem, we know that $\boldA = \boldQ \boldLambda \boldQ^\T$ where $\boldQ$ is an orthogonal matrix and $\boldLambda$ is the diagonal matrix formed from the eigenvalues of $\boldA$. It follows that $\boldA^2 = \boldQ \boldLambda^2 \boldQ^\T$ and, since $\boldA$ is idempotent, that $\boldQ \boldLambda \boldQ^\T =  \boldQ \boldLambda^2 \boldQ^\T$. From this we obtain $\boldLambda = \boldLambda^2$. For diagonal matrices, powers are obtained by taking powers of the diagonal elements, from which we get $\lambda_n = \lambda^2_n$ for any eigenvalue $\lambda_n$. Hence $\lambda_n \in \{0, 1\}$ as claimed.
+By the spectral decomposition theorem, we know that $\boldA = \boldQ \boldLambda \boldQ^\T$ where $\boldQ$ is an orthogonal matrix and $\boldLambda$ is the diagonal matrix formed from the eigenvalues of $\boldA$. It follows (see {prf:ref}`eg-eapo`) that $\boldA^2 = \boldQ \boldLambda^2 \boldQ^\T$ and, since $\boldA$ is idempotent, that $\boldQ \boldLambda \boldQ^\T =  \boldQ \boldLambda^2 \boldQ^\T$. From this we obtain $\boldLambda = \boldLambda^2$. For diagonal matrices, powers are obtained by taking powers of the diagonal elements, from which we get $\lambda_n = \lambda^2_n$ for any eigenvalue $\lambda_n$. Hence $\lambda_n \in \{0, 1\}$ as claimed.
 
 ◻
 ```

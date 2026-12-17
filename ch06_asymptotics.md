@@ -759,7 +759,7 @@ Let $\boldx_n \toprob \boldx$ and $\boldy_n \toprob \boldy$. Fix $\delta > 0$. U
 \end{aligned}
 ```
 
-By monotonicity and subadditivity of $\PP$, we then have
+By monotonicity and subadditivity of $\PP$ (see {prf:ref}`fa-bpro2`), we then have
 
 ```{math}
 :enumerated: false

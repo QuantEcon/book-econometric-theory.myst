@@ -494,7 +494,7 @@ $$ (eq-rdli)
 ```
 
 
-{prf:ref}`ex-pfr` asks you to prove this. [Fact %s](#fa-rdli) is a version of the law of total probability . To calculate the probability of reaching $B$ next period, we sum the probability of that event given outcome $\bolds$ today, weighted by the probability that $\bolds$ occurs today. Here's a parallel result for the density case.
+{prf:ref}`ex-pfr` asks you to prove this. [Fact %s](#fa-rdli) is a version of the law of total probability (see {eq}`eq-dltp`). To calculate the probability of reaching $B$ next period, we sum the probability of that event given outcome $\bolds$ today, weighted by the probability that $\bolds$ occurs today. Here's a parallel result for the density case.
 
 ```{prf:property}
 :label: fa-detsmp
@@ -883,7 +883,7 @@ Letting $L := |b_0| + |b_1|$ and $\lambda := \max\{|a_0|, |a_1|\}$, we then have
 
 ```{prf:example}
 
-Recall the ARCH process $x_{t+1} = (\alpha_0 + \alpha_1 x_t^2)^{1/2} w_{t+1}$ from {eq}`eq-arch`, where $\{ w_t \}$ is IID and standard normal. In [example %s](#eg-archas) we saw that this model has a stationary distribution on $S=\RR$ whenever $\alpha_0 > 0$ and $0 \leq \alpha_1 < 1$. In particular, we showed in {eq}`eq-archas` that it satisfies drift with respect to the coercive function $V(s) = s^2$. This gives condition (b) of [theorem %s](#t-umspt). Condition (a) also holds because the transition density is continuous and everywhere positive.
+Recall the ARCH process $x_{t+1} = (\alpha_0 + \alpha_1 x_t^2)^{1/2} w_{t+1}$ from {eq}`eq-arch`, where $\{ w_t \}$ is IID and standard normal. In [example %s](#eg-archas) we saw that this model has a stationary distribution on $S=\RR$ whenever $\alpha_0 > 0$ and $0 \leq \alpha_1 < 1$. In particular, we showed in {eq}`eq-archas` that it satisfies drift with respect to the coercive function $V(s) = s^2$. This gives condition (b) of [theorem %s](#t-umspt). Condition (a) also holds because the transition density is continuous and everywhere positive (see {eq}`eq-arch_td`).
 ```
 
 

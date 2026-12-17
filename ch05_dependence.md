@@ -33,7 +33,7 @@ Consider a random sample listing the income $y_n$ of $n=1,\ldots,N$ individuals 
 ```
 
 
-The definition of a random vector ensures that $\{\boldx \in B\}$ is a well-defined event for every $B \in \bB(\RR^N)$. If we want to ensure that some transformation $\boldy = f(\boldx)$ is likewise a random vector, we need a restriction on $f$ so that $\{\boldy \in B\}$ is also a well-defined event. The appropriate restriction is $\bB$-measurability, which, analogous to the scalar case , means that $f \colon \RR^N \to \RR^M$ satisfies $f^{-1}(B) \in \bB(\RR^N)$ for all $B \in \bB(\RR^M)$. As in the scalar case, every kind of transformation we use in this text is $\bB$-measurable, so the restriction is never binding.
+The definition of a random vector ensures that $\{\boldx \in B\}$ is a well-defined event for every $B \in \bB(\RR^N)$. If we want to ensure that some transformation $\boldy = f(\boldx)$ is likewise a random vector, we need a restriction on $f$ so that $\{\boldy \in B\}$ is also a well-defined event. The appropriate restriction is $\bB$-measurability, which, analogous to the scalar case (see {ref}`sss-mt`), means that $f \colon \RR^N \to \RR^M$ satisfies $f^{-1}(B) \in \bB(\RR^N)$ for all $B \in \bB(\RR^M)$. As in the scalar case, every kind of transformation we use in this text is $\bB$-measurable, so the restriction is never binding.
 
 Expectations of random vectors are defined element-by-element. In particular, if $\boldx = (x_1, \ldots, x_N)$ is a random vector in $\RR^N$, then its **expectation** $\EE \boldx$ is defined as the vector of expectations
 
@@ -885,7 +885,7 @@ $$
 
 whenever the denominator is nonzero. Here $p$ stands in for either joint, marginal, or conditional density, with the type determined by the argument. (For example, $p(s_i)$ is the marginal density of $x_i$ evaluated at $s_i$.)
 
-The law of total probability extends to the density case as follows: If $(x_1, x_2)$ is a random vector on $\RR^2$, then
+The law of total probability (see {prf:ref}`fa-ltp`) extends to the density case as follows: If $(x_1, x_2)$ is a random vector on $\RR^2$, then
 
 $$
 p(s_2)
@@ -902,7 +902,7 @@ To see this, fix $s_2 \in \RR$ and integrate the joint density to get the margin
 p(s_2) = \int_{-\infty}^{\infty} p(s_1, s_2) \diff s_1
 ```
 
-Combining this result with $p(s_2 \given s_1) = p(s_1, s_2)/p(s_1)$ yields {eq}`eq-dltp`. Bayes' law also extends to the density case, giving
+Combining this result with $p(s_2 \given s_1) = p(s_1, s_2)/p(s_1)$ yields {eq}`eq-dltp`. Bayes' law (see {eq}`eq-bt`) also extends to the density case, giving
 
 $$
 p(s_2 \given s_1) = \frac{p(s_1 \given s_2) p(s_2)}{p(s_1)}
@@ -1704,7 +1704,7 @@ Fix $z \in L_2$ with $\EE z=0$ and let $S := \setntn{x \in L_2}{ \cov[ x, z] = 0
 ```{exercise}
 :label: ex-pcs
 
-Let $x \in L_2$ with $\EE x = \mu$ and $\var[x] = \sigma^2$. Let $S := \Span\{\1\}$, as in [example %s](#eg-projam). Let $\boldP := \proj S$ and let $\boldM$ be the residual projection defined by $\boldM x = x - \boldP x$. Show that $\| \boldM x \| = \sigma$.
+Let $x \in L_2$ with $\EE x = \mu$ and $\var[x] = \sigma^2$. Let $S := \Span\{\1\}$, as in [example %s](#eg-projam). Let $\boldP := \proj S$ and let $\boldM$ be the residual projection (see {eq}`eq-ann0`) defined by $\boldM x = x - \boldP x$. Show that $\| \boldM x \| = \sigma$.
 ```
 
 
@@ -1970,7 +1970,7 @@ Using $\PP\{ x + k = j \} =\PP\{ x = j -k \} = p(j - k)$ completes the proof. â—
 
 ````{solution} ex-poci
 
-Let $S$, $\boldP$, $\boldM$, and $\boldz$ be as in the statement of the question. In view of [fact %s](#fa-ucimin), to prove independence of $\boldP \boldz$ and $\boldM \boldz$ it suffices to show that $\cov[\boldP \boldz, \boldM \boldz] = \boldzero$. Since these vectors are zero-mean and $\boldM$ is symmetric , the covariance is equal to
+Let $S$, $\boldP$, $\boldM$, and $\boldz$ be as in the statement of the question. In view of [fact %s](#fa-ucimin), to prove independence of $\boldP \boldz$ and $\boldM \boldz$ it suffices to show that $\cov[\boldP \boldz, \boldM \boldz] = \boldzero$. Since these vectors are zero-mean and $\boldM$ is symmetric (see {prf:ref}`fa-pmsi`), the covariance is equal to
 
 ```{math}
 :enumerated: false

@@ -1160,7 +1160,7 @@ For the purposes of estimation, a prior can be thought of as a distribution over
 
 Note that $L(\boldtheta) := p(\boldx \given \boldtheta)$ is the likelihood function.
 
-Priors are reassessed based on evidence in the data. This process leads to an updated density over parameter space called the **posterior distribution**, which we represent by $\pi(\boldtheta \given \boldx)$. The posterior is obtained via an application of Bayes' law, which leads us to
+Priors are reassessed based on evidence in the data. This process leads to an updated density over parameter space called the **posterior distribution**, which we represent by $\pi(\boldtheta \given \boldx)$. The posterior is obtained via an application of Bayes' law (see {eq}`eq-brdc`), which leads us to
 
 $$
 \pi(\boldtheta \given \boldx) 

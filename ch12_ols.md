@@ -1016,7 +1016,7 @@ Without $\EE [ \boldu \given \boldX ] = \boldzero$, we cannot assert that the ri
 
 As discussed in several parts of this text, striving for unbiasedness is somewhat misguided. Better estimators can usually be constructed by admitting some degree of bias in order to penalize complexity (thereby acknowledging that the empirical distribution is not the true distribution). However, there is an important difference with the bias in {eq}`eq-bien`. Good estimators reduce bias as the sample size increases, so that the object they aim to compute can be recovered asymptotically. This is not true for the OLS estimator when exogeneity fails.
 
-To see this, recall from [theorem %s](#t-cwa) that $\hboldbeta \, \toprob  \, \EE[ \boldx \boldx^\T]^{-1} \, \EE[\boldx \, y]$ as $N \to \infty$. The right-hand side is the vector of coefficients in the best linear predictor. If $y = \boldx^\T \boldbeta + u$, then this becomes
+To see this, recall from [theorem %s](#t-cwa) that $\hboldbeta \, \toprob  \, \EE[ \boldx \boldx^\T]^{-1} \, \EE[\boldx \, y]$ as $N \to \infty$. The right-hand side is the vector of coefficients in the best linear predictor (see {eq}`eq-mpr`). If $y = \boldx^\T \boldbeta + u$, then this becomes
 
 ```{math}
 :enumerated: false

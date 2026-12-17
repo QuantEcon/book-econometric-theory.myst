@@ -13,7 +13,7 @@ Nonparametric density estimation is an application of regularization to the prob
 ### Introduction
 Suppose our data consist of IID observations $\boldx_1, \ldots, \boldx_N$ from unknown distribution $P$ on $\RR^d$. We assume throughout this section that $P$ is absolutely continuous. Our aim is to estimate the density of $P$, denoted below by $f$.
 
-We know how to do this in a parametric setting. For example, let's add the assumption that $f$ belongs to the class of normal densities on $\RR$, so that $f = f(\cdot \, ; \mu, \sigma) =$ the normal density for distribution $\nN(\mu, \sigma^2)$. The MLEs of the parameters are $\hat \mu_N := \bar x_N$ and $\hat \sigma_N := s_N$ . Plugging these back into $f$ gives density estimate $f(\cdot \,; \bar x_N, s_N)$. Since $\bar x_N$ and $s_N$ are consistent (see {ref}`ss-ape`), the random density $f(\cdot \,; \bar x_N, s_N)$ will be close to $f(\cdot \,; \mu, \sigma)$ with high probability for large $N$.
+We know how to do this in a parametric setting. For example, let's add the assumption that $f$ belongs to the class of normal densities on $\RR$, so that $f = f(\cdot \, ; \mu, \sigma) =$ the normal density for distribution $\nN(\mu, \sigma^2)$. The MLEs of the parameters are $\hat \mu_N := \bar x_N$ and $\hat \sigma_N := s_N$ (see {prf:ref}`eg-mlen`). Plugging these back into $f$ gives density estimate $f(\cdot \,; \bar x_N, s_N)$. Since $\bar x_N$ and $s_N$ are consistent (see {ref}`ss-ape`), the random density $f(\cdot \,; \bar x_N, s_N)$ will be close to $f(\cdot \,; \mu, \sigma)$ with high probability for large $N$.
 
 We can clarify convergence of the densities themselves if we extend the notion of consistency from vectors to densities. To extend consistency to densities we need a notion of global deviation between densities. Perhaps the most important measures of global distance are the $L_p$ distances. Let's now define and discuss them.
 
@@ -226,7 +226,7 @@ For a proof, see theorem 9.1 of {cite}`devroye2012combinatorial`.
 
 #### Convolution and KDEs
 
-Let $h$ be a positive number and let $K_h$ be as defined in {eq}`eq-kh`. Using this notation, we can rewrite the KDE in {eq}`eq-npkde` as $\hat f_N(\bolds) = \frac{1}{N} \sum_{n=1}^N K_h(\bolds - \boldx_n)$. Letting $\hat P_N$ denote the empirical distribution of the sample and recalling the expression for integrals with respect to $\hat P_N$, we can also write this as $\hat f_N(\bolds') =  \int K_h(\bolds' - \bolds) \hat P_N(\diff \bolds)$, or, more simply,
+Let $h$ be a positive number and let $K_h$ be as defined in {eq}`eq-kh`. Using this notation, we can rewrite the KDE in {eq}`eq-npkde` as $\hat f_N(\bolds) = \frac{1}{N} \sum_{n=1}^N K_h(\bolds - \boldx_n)$. Letting $\hat P_N$ denote the empirical distribution of the sample and recalling the expression for integrals with respect to $\hat P_N$ (see {eq}`eq-expue`), we can also write this as $\hat f_N(\bolds') =  \int K_h(\bolds' - \bolds) \hat P_N(\diff \bolds)$, or, more simply,
 
 $$
 \hat f_N = K_h \star \hat P_N
@@ -269,7 +269,7 @@ One way to think about the relationship between inference and the sample is that
 
 **Proof of [theorem %s](#t-kdec).**
 
-By [fact %s](#fa-stz), the approximation error converges to zero under the conditions of [theorem %s](#t-kdec). Hence it suffices to show that the estimation error converges in probability to zero. Fix $\delta > 0$. By Chebyshev's inequality, we have
+By [fact %s](#fa-stz), the approximation error converges to zero under the conditions of [theorem %s](#t-kdec). Hence it suffices to show that the estimation error converges in probability to zero. Fix $\delta > 0$. By Chebyshev's inequality (see {eq}`eq-chein0`), we have
 
 ```{math}
 :enumerated: false
@@ -811,7 +811,7 @@ Let $x$ be a finite random variable taking value $s_n$ in $\{s_n\}_{n=1}^N$ with
 ```{exercise}
 :label: ex-skh
 
-Let $\boldx$ be multivariate Gaussian, with distribution $\nN(\boldmu, \boldSigma)$ and let $h > 0$. Suppose that $\boldSigma$ is nonsingular. Let $K$ be the density of $\boldx$ and let $K_h$ be the density of $h \boldx$. Show that $K$ and $K_h$ satisfy the relationship shown in {eq}`eq-kh`. (The result is true more generally but the Gaussian case is a nice exercise.)
+Let $\boldx$ be multivariate Gaussian, with distribution $\nN(\boldmu, \boldSigma)$ and let $h > 0$. Suppose that $\boldSigma$ is nonsingular. Let $K$ be the density of $\boldx$ (see {eq}`eq-mnormden`) and let $K_h$ be the density of $h \boldx$. Show that $K$ and $K_h$ satisfy the relationship shown in {eq}`eq-kh`. (The result is true more generally but the Gaussian case is a nice exercise.)
 ```
 
 
@@ -939,7 +939,7 @@ Differentiating with respect to $s'$ gives the stated form for the density of $z
 
 ````{solution} ex-skh
 
-Adopting the setting and notation of [ex. %s](#ex-skh), our aim is to show that $K$ and $K_h$ satisfy {eq}`eq-kh`. By our rules for linear transforms of Gaussians, the distribution of $h\boldx$ is $\nN(h \boldmu, h^2 \boldSigma)$. That is,
+Adopting the setting and notation of [ex. %s](#ex-skh), our aim is to show that $K$ and $K_h$ satisfy {eq}`eq-kh`. By our rules for linear transforms of Gaussians (see {prf:ref}`fa-nipre`), the distribution of $h\boldx$ is $\nN(h \boldmu, h^2 \boldSigma)$. That is,
 
 ```{math}
 :enumerated: false

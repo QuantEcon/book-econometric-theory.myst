@@ -214,7 +214,7 @@ To see this, take the limit and apply {eq}`eq-nbsez` to get
 ````{prf:example}
 :label: eg-ldss
 
-Let $\bar x_N$ be the sample mean of IID data $\{x_n\}$. Suppose that these data come from some distribution with finite second moment. Let $\mu$ denote the common mean and let $\sigma^2$ denote the variance. Let $s_N$ be the sample standard deviation. Combining the central limit theorem and consistency of $s_N$ for $\sigma$, we have
+Let $\bar x_N$ be the sample mean of IID data $\{x_n\}$. Suppose that these data come from some distribution with finite second moment. Let $\mu$ denote the common mean and let $\sigma^2$ denote the variance. Let $s_N$ be the sample standard deviation. Combining the central limit theorem and consistency of $s_N$ for $\sigma$ (see {prf:ref}`eg-ssdc`), we have
 
 $$
 \sqrt{N}(\bar x_N - \mu) \tod \nN(0, \sigma^2)
@@ -635,7 +635,7 @@ $$ (eq-unemp)
 
 Here $\{u_t\}$ is unemployment, $a$ and $b$ are parameters and $\{\epsilon_t\}$ is a zero-mean innovation (see eq. (5) of {cite:author}`mitchell1993testing` {cite:year}`mitchell1993testing`). Letting $T$ be the length of the sample, the standard one-sided Dickey–Fuller test of the unit root null is to
 
-(i) estimate the parameters as $\hat a$ and $\hat b$ by least squares and
+(i) estimate the parameters as $\hat a$ and $\hat b$ by least squares (see {eq}`eq-solse`) and
 
 (ii) reject the null if $T (\hat a - 1) < c$, where $c$ is a critical value.
 
