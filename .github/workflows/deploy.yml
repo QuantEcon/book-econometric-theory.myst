@@ -4,10 +4,11 @@ name: Build, preview and deploy the web edition
 # on the pull request; a push to main is built, deployed to GitHub Pages and
 # read back from the live site. Both use QuantEcon/actions.
 #
-# This repository's content is generated in the private source repository
-# and pushed here by its mystmd/scripts/publish.sh, which replaces everything
-# but .git. This workflow is kept there, in mystmd/publish/.github/workflows/,
-# so a change made only here is undone by the next publish.
+# This repository owns its build: this workflow, myst.yml, the README and the
+# hand-written pages change here, by pull request. The generated pages,
+# figures, references and working-draft PDF arrive in pull requests opened by
+# the private source repository's publish (its mystmd/scripts/publish.sh, or
+# its publish workflow), which change only those files.
 
 on:
   pull_request:
@@ -71,8 +72,8 @@ jobs:
     # https://pr-<number>-book-econometric-theory-preview.quantecon.workers.dev.
     # Only this job holds the Worker's token, and it runs no code from the
     # repository. A pull request from a fork, or from Dependabot, gets no
-    # secrets: the action then deploys nothing and says so. The Worker and the
-    # repository's two Cloudflare secrets must exist first.
+    # secrets, and this job then fails, saying the secrets are missing. The
+    # Worker and the repository's two Cloudflare secrets must exist first.
     needs: build
     runs-on: ubuntu-latest
     permissions:
