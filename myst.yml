@@ -29,8 +29,9 @@ project:
   # the site is published from, and there is no edit link.
   github: https://github.com/QuantEcon/book-econometric-theory.myst
   edit_url: null
-  # The working-draft PDF, built from ../et.tex and copied in by
-  # scripts/publish.sh.
+  # The working-draft PDF, built from the LaTeX source's et.tex and brought
+  # here by its publish (QuantEcon/book-econometric-theory,
+  # mystmd/scripts/publish.sh).
   downloads:
     - file: primer-econometric-theory-draft.pdf
       title: Working draft (PDF)
@@ -116,8 +117,10 @@ project:
       children:
         - file: appendix.md
           title: Appendix
-  # Generated from ../mpreamb.tex, with KaTeX substitutes where it lacks the
-  # LaTeX (\mathbbm, \sc small caps, stackengine, \nobreak).
+  # From the LaTeX source's mpreamb.tex, with KaTeX substitutes where it lacks
+  # the LaTeX (\mathbbm, \sc small caps, stackengine, \nobreak). The publish
+  # does not bring this block over: a macro added to mpreamb.tex is added here
+  # by pull request.
   math:
     '\T': '{\intercal}'
     '\leq': '\leqslant'
@@ -284,10 +287,10 @@ site:
     # base_url comes from BASE_URL in the deploy workflow
     # The logo at the top left, from John's cover art: cropped to the drawing,
     # with the white around it cleared. The dark copy has a light axis and
-    # outlines. It sits in figures/ because publish.sh already copies that
-    # folder; it is not a figure of the book.
-    logo: figures/logo.png
-    logo_dark: figures/logo-dark.png
+    # outlines. It is this edition's own, in images/ beside the cover art;
+    # figures/ is the source's, mirrored by each publish.
+    logo: images/logo.png
+    logo_dark: images/logo-dark.png
     logo_alt: Three overlapping probability densities
     logo_text: A Primer in Econometric Theory
   parts:
