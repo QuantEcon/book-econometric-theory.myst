@@ -293,6 +293,14 @@ site:
     logo_alt: Three overlapping probability densities
     logo_text: A Primer in Econometric Theory
   parts:
+    # The cover's printed-book card, as on Economic Networks' cover. The list
+    # at the end becomes its buttons, the first filled.
+    print_edition: |
+      **MIT Press, 2016**
+
+      ISBN 978-0-262-03490-6
+
+      - [Buy from MIT Press](https://mitpress.mit.edu/9780262034906/a-primer-in-econometric-theory/)
     footer: |
       © John Stachurski. This is a working draft of *A Primer in Econometric
       Theory*; the final version is published by
