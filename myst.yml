@@ -1,12 +1,9 @@
 version: 1
 project:
-  # (i)/(a) list markers: the fork parses them (qe-v8+), book-theme renders
-  # every ordered list as 1., 2., ...; this plugin + book.css draw the
-  # print markers. Copied from QuantEcon/book-dp2's mystmd/.
-  plugins:
-    - fancy-lists.mjs
   title: "A Primer in Econometric Theory"
-  subtitle: "Working draft"
+  # The art on the cover's drawn book, and the image when a page is shared:
+  # John's cover art, at 1200px.
+  thumbnail: images/cover-art.jpg
   description: >-
     A quick course on modern econometric and statistical theory, with the
     underlying ideas from probability and linear algebra, focusing on
@@ -31,8 +28,9 @@ project:
   # the site is published from, and there is no edit link.
   github: https://github.com/QuantEcon/book-econometric-theory.myst
   edit_url: null
-  # The working-draft PDF, built from ../et.tex and copied in by
-  # scripts/publish.sh.
+  # The working-draft PDF, built from the LaTeX source's et.tex and brought
+  # here by its publish (QuantEcon/book-econometric-theory,
+  # mystmd/scripts/publish.sh).
   downloads:
     - file: primer-econometric-theory-draft.pdf
       title: Working draft (PDF)
@@ -67,6 +65,8 @@ project:
     - title: Front Matter
       section: frontmatter
       children:
+        - file: contents.md
+          title: Contents
         - file: preface.md
           title: Preface
         - file: common_symbols.md
@@ -116,8 +116,10 @@ project:
       children:
         - file: appendix.md
           title: Appendix
-  # Generated from ../mpreamb.tex, with KaTeX substitutes where it lacks the
-  # LaTeX (\mathbbm, \sc small caps, stackengine, \nobreak).
+  # From the LaTeX source's mpreamb.tex, with KaTeX substitutes where it lacks
+  # the LaTeX (\mathbbm, \sc small caps, stackengine, \nobreak). The publish
+  # does not bring this block over: a macro added to mpreamb.tex is added here
+  # by pull request.
   math:
     '\T': '{\intercal}'
     '\leq': '\leqslant'
@@ -271,22 +273,23 @@ project:
     '\ocirc': '\overset{\circ}{#1}'
 
 site:
-  # QuantEcon's build of the book theme: upstream book-theme 1.4.1 plus a fix
-  # that heads each fact box "Fact" rather than "Property", taking the word
-  # from the `proof:property` entry under `numbering:` above
-  # (QuantEcon/mystmd#149). Pinned to a release: `template: book-theme` takes
-  # upstream's latest at every build, and its next release will not run under
-  # the mystmd this edition pins.
-  template: https://github.com/QuantEcon/myst-theme/releases/download/qe-v1/book-theme.zip
+  # The QuantEcon book theme, pinned to a release. It draws the (i)/(a) list
+  # markers and captions itself, gives every content image a white ground in
+  # the dark colour scheme, puts the PDF download, a Cite menu and the source
+  # in the masthead of every page, and opens in the light colour scheme unless
+  # the reader has chosen otherwise with its toggle.
+  template: https://github.com/QuantEcon/quantecon-theme.mystmd/releases/download/book-v0.2.0/quantecon-theme-book.zip
   options:
-    style: book.css
+    default_color_scheme: light
+    # For the canonical link, og:url and the URLs in sitemap.xml and robots.txt.
+    site_url: https://emet.quantecon.org
     # base_url comes from BASE_URL in the deploy workflow
     # The logo at the top left, from John's cover art: cropped to the drawing,
     # with the white around it cleared. The dark copy has a light axis and
-    # outlines. It sits in figures/ because publish.sh already copies that
-    # folder; it is not a figure of the book.
-    logo: figures/logo.png
-    logo_dark: figures/logo-dark.png
+    # outlines. It is this edition's own, in images/ beside the cover art;
+    # figures/ is the source's, mirrored by each publish.
+    logo: images/logo.png
+    logo_dark: images/logo-dark.png
     logo_alt: Three overlapping probability densities
     logo_text: A Primer in Econometric Theory
   parts:
