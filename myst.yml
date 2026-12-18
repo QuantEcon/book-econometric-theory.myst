@@ -4,7 +4,6 @@ project:
   # The art on the cover's drawn book, and the image when a page is shared:
   # John's cover art, at 1200px.
   thumbnail: images/cover-art.jpg
-  subtitle: "Working draft"
   description: >-
     A quick course on modern econometric and statistical theory, with the
     underlying ideas from probability and linear algebra, focusing on
