@@ -72,8 +72,8 @@ jobs:
     # https://pr-<number>-book-econometric-theory-preview.quantecon.workers.dev.
     # Only this job holds the Worker's token, and it runs no code from the
     # repository. A pull request from a fork, or from Dependabot, gets no
-    # secrets, and this job then fails, saying the secrets are missing. The
-    # Worker and the repository's two Cloudflare secrets must exist first.
+    # secrets: the action then deploys nothing and says so. The Worker and
+    # the repository's two Cloudflare secrets must exist first.
     needs: build
     runs-on: ubuntu-latest
     permissions:
@@ -87,9 +87,10 @@ jobs:
         with:
           name: html
           path: _build/html
-      # On v0 again since v0.25.0 stood through the Sunday canary run of
-      # 2026-12-20 (QuantEcon/actions#402). The job needs v0.25.0 or later,
-      # the first release whose preview-cloudflare deploys to a Worker.
+      # On v0 since v0.25.0 stood through the Sunday canary run of 2026-12-20,
+      # the rule QuantEcon/actions#402 sets for moving QuantEcon/lectures to
+      # Workers mode, applied here. The job needs v0.25.0 or later, the first
+      # release whose preview-cloudflare deploys to a Worker.
       - uses: quantecon/actions/preview-cloudflare@v0
         with:
           cloudflare-api-token: ${{ secrets.CLOUDFLARE_WORKERS_TOKEN }}
