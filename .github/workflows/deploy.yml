@@ -150,7 +150,7 @@ jobs:
         # exit 0, identical warnings, numbering and styled lists, and every
         # site JSON file and HTML page identical once the hashes in copied
         # files' names are set aside. Those names are what changes: qe-v18
-        # names each copied file (the PDFs, images) by a hash of its content
+        # names each copied file (the PDF, images) by a hash of its content
         # (QuantEcon/mystmd#243), where the old hash took in the checkout's
         # file times and so changed at every deploy. Each address changes
         # once, at the first deploy on qe-v19, and then holds until the file
