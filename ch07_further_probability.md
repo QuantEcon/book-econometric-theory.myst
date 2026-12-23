@@ -115,7 +115,7 @@ Dynamics of the linear AR(1) model
 ```
 
 ```{code-block} r
-:caption: Code for figure {numref}`f-ar1_dynam` (R)
+:caption: Code for [figure %s](#f-ar1_dynam) (R)
 :name: list-ar1_dynam
 # Generates an AR(1) time series starting from x = init
 ar1ts <- function(init, n, b, a) {
