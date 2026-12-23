@@ -581,7 +581,7 @@ Simulations of the function {eq}`eq-likearch2` with $T=500$
 ```
 
 ```{code-block} r
-:caption: Code for figure {numref}`f-arch_plot` (R)
+:caption: Code for [figure %s](#f-arch_plot) (R)
 :name: list-arch_plot
 arch_like <- function(theta, data) {
     Y <- data[-1]             #  All but first element
